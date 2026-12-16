@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://audio/StoryAudio.cs" id="1"]
+
+[node name="StoryAudio" type="Node"]
+script = ExtResource("1")
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+bus = &"bgm"
+
+[node name="Voice" type="AudioStreamPlayer" parent="."]
+bus = &"voice"
+
+[node name="Effects" type="Node" parent="."]

@@ -1,0 +1,110 @@
+{
+  "fight_tut_pic00_00_bc7": {
+    "path": "res://screens/tutorial/art/pics/fight_tut_pic00_00_bc7.png",
+    "size": [
+      912,
+      592
+    ],
+    "source_row": 1179,
+    "archive_path": "graphic2d/texture/fight/fight_tut_pic/fight_tut_pic_language/00/fight_tut_pic00_00_bc7.tpc"
+  },
+  "fight_tut_pic02_01_bc7": {
+    "path": "res://screens/tutorial/art/pics/fight_tut_pic02_01_bc7.png",
+    "size": [
+      912,
+      592
+    ],
+    "source_row": 2342,
+    "archive_path": "graphic2d/texture/fight/fight_tut_pic/02/fight_tut_pic02_01_bc7.tpc"
+  },
+  "fight_tut_pic02_03_bc7": {
+    "path": "res://screens/tutorial/art/pics/fight_tut_pic02_03_bc7.png",
+    "size": [
+      912,
+      592
+    ],
+    "source_row": 3084,
+    "archive_path": "graphic2d/texture/fight/fight_tut_pic/02/fight_tut_pic02_03_bc7.tpc"
+  },
+  "fight_tut_pic02_02_bc7": {
+    "path": "res://screens/tutorial/art/pics/fight_tut_pic02_02_bc7.png",
+    "size": [
+      912,
+      592
+    ],
+    "source_row": 3358,
+    "archive_path": "graphic2d/texture/fight/fight_tut_pic/02/fight_tut_pic02_02_bc7.tpc"
+  },
+  "fight_tut_pic02_04_bc7": {
+    "path": "res://screens/tutorial/art/pics/fight_tut_pic02_04_bc7.png",
+    "size": [
+      912,
+      592
+    ],
+    "source_row": 3599,
+    "archive_path": "graphic2d/texture/fight/fight_tut_pic/02/fight_tut_pic02_04_bc7.tpc"
+  },
+  "fight_tut_pic05_01_bc7": {
+    "path": "res://screens/tutorial/art/pics/fight_tut_pic05_01_bc7.png",
+    "size": [
+      912,
+      592
+    ],
+    "source_row": 3639,
+    "archive_path": "graphic2d/texture/fight/fight_tut_pic/fight_tut_pic_language/05/fight_tut_pic05_01_bc7.tpc"
+  },
+  "fight_tut_pic01_02_bc7": {
+    "path": "res://screens/tutorial/art/pics/fight_tut_pic01_02_bc7.png",
+    "size": [
+      912,
+      592
+    ],
+    "source_row": 4396,
+    "archive_path": "graphic2d/texture/fight/fight_tut_pic/fight_tut_pic_language/01/fight_tut_pic01_02_bc7.tpc"
+  },
+  "fight_tut_pic01_01_bc7": {
+    "path": "res://screens/tutorial/art/pics/fight_tut_pic01_01_bc7.png",
+    "size": [
+      913,
+      592
+    ],
+    "source_row": 4401,
+    "archive_path": "graphic2d/texture/fight/fight_tut_pic/01/fight_tut_pic01_01_bc7.tpc"
+  },
+  "fight_tut_pic01_00_bc7": {
+    "path": "res://screens/tutorial/art/pics/fight_tut_pic01_00_bc7.png",
+    "size": [
+      912,
+      592
+    ],
+    "source_row": 3861,
+    "archive_path": "graphic2d/texture/fight/fight_tut_pic/fight_tut_pic_language/01/fight_tut_pic01_00_bc7.tpc"
+  },
+  "fight_tut_pic01_03_bc7": {
+    "path": "res://screens/tutorial/art/pics/fight_tut_pic01_03_bc7.png",
+    "size": [
+      912,
+      592
+    ],
+    "source_row": 3890,
+    "archive_path": "graphic2d/texture/fight/fight_tut_pic/01/fight_tut_pic01_03_bc7.tpc"
+  },
+  "fight_tut_pic05_00_bc7": {
+    "path": "res://screens/tutorial/art/pics/fight_tut_pic05_00_bc7.png",
+    "size": [
+      912,
+      592
+    ],
+    "source_row": 3944,
+    "archive_path": "graphic2d/texture/fight/fight_tut_pic/fight_tut_pic_language/05/fight_tut_pic05_00_bc7.tpc"
+  },
+  "fight_tut_pic02_05_bc7": {
+    "path": "res://screens/tutorial/art/pics/fight_tut_pic02_05_bc7.png",
+    "size": [
+      912,
+      592
+    ],
+    "source_row": 3976,
+    "archive_path": "graphic2d/texture/fight/fight_tut_pic/02/fight_tut_pic02_05_bc7.tpc"
+  }
+}

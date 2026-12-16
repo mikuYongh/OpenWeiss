@@ -1,0 +1,3064 @@
+{
+ "71": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "cca68ebf3b8e6b0b58f81771beb82fdae90666d7bcdf341aafa4efd030c6fb52"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "288355e274c43fd8460a949e9db7083f9fc95372a5e339b7b7fb30ed09a15d93"
+  }
+ ],
+ "77": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "723de02b3127bb4f25d11c8a9d99255edee82e069260fe949179325414644d96"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "7336f616c3df1b74bce6a23bba981b45bae408209d4cc962da5987e48bbcb9c8"
+  }
+ ],
+ "85": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "70019b4a379ab5c02c6b2d51b4bca7ad2c4eea539f355c401b67d2a4b12bc2f2",
+   "rule": {
+    "type": "power",
+    "condition": "assist_level",
+    "amount": 500,
+    "own": false
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "078676984ff1625c39e48d5bda03f5ac34a349f42f0cbe76765b75f51dba3cbf"
+  }
+ ],
+ "124": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "70f039681ce07a847f0dd0d96016f415172933ab59958194f17b65ea62609549",
+   "rule": {
+    "type": "power",
+    "condition": "other_count",
+    "amount": 1000,
+    "own": false,
+    "trait": 14
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "fa9929d230e5378e3040b828fcac0f27b2a9cf0abe4063ac73f41b593aa6ee34"
+  }
+ ],
+ "187": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "bff255e6b30e815b6d03f881f07ee12fec70c82226e48193888450fc0f88b779",
+   "delegate": "offline_battle"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "85ed4e3d0b37e83fd0eef2149cf9c18fdad66edd6a1115ebc97a2786e7774e5a",
+   "delegate": "offline_battle"
+  }
+ ],
+ "550": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "1803bea166dd49184083cddd9a9ef141355238ec518f171a1214df08715bde67",
+   "rule": {
+    "type": "power",
+    "condition": "always",
+    "amount": 1000,
+    "own": true
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "1232ba3db64a3a0310ed5398f621356f0ea0c19d6c3b649fd1e00b900aeee2c6"
+  }
+ ],
+ "600": [
+  {
+   "slot": 0,
+   "kind": 3,
+   "sha256": "d699c732fa5fca04991538c203850da1f7b17de49516c36beeb6895d7162f0f5"
+  }
+ ],
+ "673": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "66102e24562c63d9744441580080644e0c41bf300643b3f003c228a74d01efe3"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "893b62ba6ef8bdeb653e76fddd4abdc7cc62c793efc310c80f1f69c837e5b0dd"
+  }
+ ],
+ "675": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "eb52830c3502cfd88b2f6de4f0d2c0a17ab01b7df03c15fcfb1c4eab0fc6bad9"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "6454368561b8ce535a906d5ec2c2a75a156aeb9761c7846ad3ecdb41ef9df737"
+  }
+ ],
+ "676": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "b3e92cff022a3ed77675f5905d6e5506b0508acf188158f84bf508e44622db0c",
+   "delegate": "offline_battle"
+  }
+ ],
+ "677": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "aa5d1e311159530c8b6e3e8f2967e4bb8b14380fd5f8c5e29d3b39e966468491"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "3cfe774195cf04f3648d250a0dbae7616feb49a17061b5ca91445336c9be6c6c"
+  }
+ ],
+ "678": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "4c09da283f3a3a4fb87c6f303278b1ed98a2f4c50a19c0dd96c7b9090b4986a7"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "ac2c719ca3f4f5f5d1fd70663962f142dd8f887daae1483b2491ce5315fd581f"
+  }
+ ],
+ "679": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "3cceb8ee5226f8572687700f4f2bc4bd21da30e7809d6c15968fda3d20d2ef2b"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "bfea4517b6dbe5ec220b8c6a015a21ee5e3ef5d42134036aaf7523fe5fb2f151"
+  }
+ ],
+ "680": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "902e4af95008be03dfda777e92c850a173e73e55468bf4ab2f2d586146e33372",
+   "rule": {
+    "type": "power",
+    "condition": "all_trait",
+    "amount": 2000,
+    "own": true,
+    "trait": 110
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "5aabb48b2436c346b8463b16094a0d94a75a660a304324d5fd80798fe9456c46"
+  }
+ ],
+ "683": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "25758a9564d8a85f7d58e8b9d132852e7f5064a137e677a62d8a1c1524e56b92"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "c77fa41069b2bb825548d8470fe57328a14c90984116a6d4121847dd6a38fd3a"
+  }
+ ],
+ "684": [
+  {
+   "slot": 0,
+   "kind": 4,
+   "sha256": "3aa731413c29041b5f895284f42932088697d63a690a11861fd0fc9ef73a9970"
+  }
+ ],
+ "685": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "02184d734f56cb633013f8b6dfbd01f57eab40250e8ab4255f2ea63dccc29a53",
+   "delegate": "offline_battle"
+  }
+ ],
+ "833": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "2b1b3ef919de87619c6bf531e44d2ffe22da1f87de489a945db7c91388f112b1"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "975a5a36e00a3688760d51e3d58907baec3dd3bfe97e373d03a8a5a4bc836a32"
+  }
+ ],
+ "5000": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "1de11cb5bbdcd07cd3347503ddd0451d1cdea786f742f30958905f582aa49e0c",
+   "rule": {
+    "type": "power",
+    "condition": "other_min",
+    "amount": 1500,
+    "own": true,
+    "trait": 2,
+    "minimum": 1
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "3ca74b70550ec5b4ce5842357e96a178cdd91896a5535841e07efc915eec997e"
+  }
+ ],
+ "5003": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "1daa41701b49aaadec2fba089e95ae2c2cdbfc2ad71f84f39b9212532b17ddda",
+   "rule": {
+    "type": "any_color"
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 1,
+   "sha256": "0402230f3ff9b1446f399b593c397251ca0604a4c9d84c9658fc5a1fb8befc40",
+   "rule": {
+    "type": "hand_level",
+    "condition": "four_trait",
+    "trait": 2
+   }
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "81acf2f731c593d6862b5783fc7627bd1cf9edfc61aba58d96f6c96fb0badcb0"
+  }
+ ],
+ "5006": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "ac4566172c48f785af59cbb2cdeb2079f83ab92676fed0093dcf17570f89e179"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "4975d1652cf9b5cb6a6efa3a3ff8a6e83d869c223bdd3f56ba30cbabcf01f049"
+  }
+ ],
+ "5008": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "7a74eff117c642e52af88664d07a816b0198f3a15b237864c0d7b02ed020e22c"
+  }
+ ],
+ "5020": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "60a3ee221a7015203e1e4b80894b83bd02b344e647994804118ff30c03d5ac9b"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "e24d86384bbc56b7f1ae1cb33af80ca033e331a1f3840888ff5b53faa6c21c2a"
+  }
+ ],
+ "5024": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "e7514c71cda267c690bf126f5a6e6796ab1281735b4caff77c13bb5fd52a8caf"
+  }
+ ],
+ "5035": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "cc54f724e8c88277d86d36ce4485af2b2d3695ecbec8f69b6d374c8865cb2dd0"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "232a26e1ec53a74d6b9a1a4911a2ae9b3a6ddbd86b2a0e7dcded126f51d1605d"
+  }
+ ],
+ "5038": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "947b2cd4174579b3e9ecf61672e8e756348b7d064f8dbdc2d8fc35cf38352cdf"
+  }
+ ],
+ "5041": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "5d171ce63cb7f648835f55a8ecf3dea40257571374fde0c9e10ff6ba0e967cfe"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "c1a1daed1273ff93dd3f1f8aa09b444d14097d8e7adeeb5d479fd85cd14d15cc"
+  }
+ ],
+ "5060": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "b9059bc402ee412c60b8f91ad87ed4940caa27f2d1c548f24d128550a4b7b9b1"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "897b37f4072ba33a14769d16ca8002bdc762a0220ebadd2d9f4a6267a9b35a96"
+  }
+ ],
+ "5072": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "1232ad545db892451de4454a2a0120ed5f641e6e452379d2d9ea66d25b15e3ac"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "8546d4a208bbf2bd84b806957d23e6a4fa1bdb695b1b7f05be62c9a03ba5bba4"
+  }
+ ],
+ "5088": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "01db163efbe4226a772438fc750326b46151daa6aebe400c646f67cb5f47193c",
+   "delegate": "offline_battle"
+  }
+ ],
+ "5094": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "8c88aad20657c25c96868dfded9a3ef1191e0470b3d81ed90c9f03f3fa403c39",
+   "delegate": "offline_battle"
+  }
+ ],
+ "5111": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "9aaa13778ed531da7d9810f229adb18f00e80fe017a99a74c8aef95991bed91f"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "1d047bee09a66810a29afc34671675337c46caca142048214640c5f19b5a25cc"
+  }
+ ],
+ "5114": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "48516c3c4880a0353016c29894a0bc4b2e3a891135e43de703fe2ca6c20fc127"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "abaa1dfdbf342b407e154475039c2f8cfd9bd370125af1547c720a2a50c1d0bc"
+  }
+ ],
+ "5117": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "17d6b38dc865620983d6645be6091d31a50cd028365adfc565fe29fa3cdfb820"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "235afe4f62f272fa65ee82061ffe3b2b10e41658a0050b795f0eab86697f93bc"
+  }
+ ],
+ "5141": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "65989b9b99a610f431313836db95baee8fdab1970480c60ed4a7a118794d61f0",
+   "delegate": "offline_battle"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "1ee16c3920b81c0757cdf36a26ed7526f76fbc7bae1b9b4249b15261f71091d9"
+  }
+ ],
+ "5145": [
+  {
+   "slot": 0,
+   "kind": 4,
+   "sha256": "ffa9b4cfc3a4d77bf4cfb8bad4c1d728ebf020cdb350fe0adb8f27ab3b6ae557"
+  }
+ ],
+ "5155": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "534a2633b878e317f9b4fe4b44cdb399b25b044753079d30fd7bb6b2b8310ee2"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "c0ef60f8ce76539ac9708a4de3f510a3df45ef724c32a9a11271c1c17de8b643"
+  }
+ ],
+ "5158": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "af4931fbf85f3994dfe0c81154f878d51da74559bd9eb8f8e7afe127345cbce6",
+   "delegate": "offline_battle"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "a63bfe407d414c29957a620d6bce800e304f07ad0d4f340339c19d904192efda",
+   "delegate": "offline_battle"
+  }
+ ],
+ "5161": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "1729fb26e28cc995ba7c055e75a4929437ae650eef7623c39f4c9e9748c00a0b"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "3b060d6c18c7717217277a3b697683d7be0af59076bd6a53e891f9735440a7d2"
+  }
+ ],
+ "5169": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "30b90e9617edac0c99123d9c52b5d26f2bf3ac646fb12dca5b5d69a0b3a97c71",
+   "rule": {
+    "type": "power",
+    "condition": "other_min",
+    "amount": 4000,
+    "own": true,
+    "trait": 2,
+    "minimum": 2
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "6aba913d2d619c3ccb585cae63c6838d2a2db986e2235226ba263f8e50d6da32"
+  }
+ ],
+ "5172": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "6bcb8fe3908c539b2511dc7c8bb7d30b00abfa10e609d589d13627ec41885ebc",
+   "rule": {
+    "type": "power",
+    "condition": "assist_level",
+    "amount": 500,
+    "own": false,
+    "trait": 2
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "dbaec0517a85b6b1346ace67cb909d2b3b23d45a21b1354fb187bfd281bea574"
+  },
+  {
+   "slot": 2,
+   "kind": 3,
+   "sha256": "3a1ba5b587671ee52a7524d4a79d3c8f8bd3fe2cfa2556cd31dc09ba6ad7529c"
+  }
+ ],
+ "5178": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "f4b88bb02c9b295c82bcf001a3eb49b294b9be00c1ba98b4b170aecf35cf9cb1",
+   "rule": {
+    "type": "hand_level",
+    "condition": "either_wait"
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "b2c469a409c234530978724314eb8f1f5233b19dfc6ca7879b2ba7ec612a16f4"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "a407f498d6f06277a2bbeb2301bf18470f5030bdf8af953795c3d5c2bdfcea84"
+  }
+ ],
+ "5185": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "bd13308c50d60140e0e64f3362ca9cc3f4066e5d19d82be44ccc568140d50097"
+  }
+ ],
+ "5213": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "06fdd971beda5289af552e7c757b8a9f27b59d683be5f13e7a193cbc93f6b141"
+  }
+ ],
+ "5222": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "94a4d48cfbf7480c4ff9806a0b8a7250d10e9a0a38853617096dfb79555fd1cd",
+   "delegate": "offline_battle"
+  }
+ ],
+ "5224": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "f0d34e4b0c89af3ae845c9580bcab9e6920ce6d0e5834ca92fddfdc9671e23dd",
+   "delegate": "offline_battle"
+  }
+ ],
+ "5304": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "ad3517440d1460ce97f8bf33eaf190960838b2cd09ba42774428da8b46359ea4",
+   "rule": {
+    "type": "hand_level",
+    "condition": "own_wait"
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 1,
+   "sha256": "26595da65721081e20084925ee492bb19d7abc27efb5714625fba59466161ef2",
+   "rule": {
+    "type": "power",
+    "condition": "other_count",
+    "amount": 500,
+    "own": false,
+    "trait": 14
+   }
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "6f1e55dfd9fa0ac9c6615b994274c73fe82dc5bdd23afcbf57941ab791e98823"
+  }
+ ],
+ "5319": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "b85a2e3c617dc6155769e99232e5b108b10fc965c965a9bc10213ad859b4cc3e",
+   "delegate": "offline_battle"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "b78fc35d9aa52576bd4a2a1a6ff8b0bf93174653f810d40a6b416eea020b662d",
+   "delegate": "offline_battle"
+  }
+ ],
+ "5336": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "ecd134ccb9159ec5c3a2f4228cb6fff76bf68abfddc33b02fad002855f654abf"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "e2a0b8ed5b2485c77a759cbd86d4ec2e4b8a7b94a621029208931f43057f0e02"
+  }
+ ],
+ "5340": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "96e60beee28dfbf0511607a875f2f3303004c38c4ed69994ca0022271b0539cc"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "62b5aabb811aac66e249247e71b3645cdee00ceb4edaeb6176b427f6c6b9d31b"
+  }
+ ],
+ "5347": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "9f972bd9118c78c20bbb282173e5b6ef5892b7d3d8e06b3c64348aee36fbfb21"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "34f479503fa8f3917cdd5a568f095fef7a2bf641a32425d8fb24be4173773cc0"
+  }
+ ],
+ "5377": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "fe6b0e17024ed9d81064815271df5310c775fe3cfcb353b65765073e1ef35727"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "53bc9b7074c217919ebd65347a9e755693aa981cf0574529b2d87131aad1735a"
+  }
+ ],
+ "5393": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "293fe06c710c2e1ead19d235d0987032ddbc145403ef4138aae4282da22a56fe"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "70b46e68351b03d6172b46669d5d080e329f5a631aa9d04b612f22b6e8608fd3"
+  }
+ ],
+ "5415": [
+  {
+   "slot": 0,
+   "kind": 4,
+   "sha256": "85810f66e67fe8cc7877b3448d061d54b66c4ff193b53f9f9fca72e222681573"
+  }
+ ],
+ "5434": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "6b7c784380a94ab6caeb785ad364dc9636510ba35ded64b55d17f647c9059b4d",
+   "delegate": "offline_battle"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "c55ae2e2e32fad06cdef4514ad3f07ed79a501373d28f00bfc4cd02a07e2071d",
+   "delegate": "offline_battle"
+  }
+ ],
+ "5437": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "f7d79e5e99688ce54953d0d4cc10238608448fc7105104fc83e48a07335b70ae",
+   "rule": {
+    "type": "power",
+    "condition": "other_name",
+    "amount": 1500,
+    "own": false,
+    "name": "\u4e8c\u4e43"
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "77bf934036da69df7848247d79695d38203a43628a4601f132bd96c48f736b38"
+  }
+ ],
+ "5442": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "d7e1e2f1cc8148aad314336dfb48eed20d49b0549ad311934cd6ca59b2bba655",
+   "rule": {
+    "type": "power",
+    "condition": "other_min",
+    "amount": 2000,
+    "own": false,
+    "trait": 14,
+    "minimum": 2
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 1,
+   "sha256": "07a6e4f242841d269de7a0b1e05680b2869a06dbbd14ff7d4c1c70aef04858a9"
+  }
+ ],
+ "5500": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "c7ffff9927ccfbf05bc73c4afc71d36138d0168f1b9859d3b309060a8ec4679f"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "99fca6f1be5b9e56d8728328fa5135b9cff86527c7f59209daa5d045b1874dd1"
+  }
+ ],
+ "5502": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "902b6ff30a584c8122b6f716792223d493c9aa6397fdc93f93e1e1203e744ede"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "405e4e96df2aca81ed2ef290d642b1e6ba3960fc3ff346bc5804786c2b389b32"
+  }
+ ],
+ "5506": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "a789979ca5ff76dd45a4fdfbec422cf9e2240ae2c4863f329afc8c489a0bbd85",
+   "rule": {
+    "type": "power",
+    "condition": "assist",
+    "amount": 1000,
+    "own": true,
+    "max_level": 0
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "554202d1896859b5a60df37ae2bcb3f0016f8f89e4bb80d3f553c47a715170d2"
+  }
+ ],
+ "5508": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "d2fcb08e2433daed1dae98475d24d2e82ce1079b6e4ff32686b24ba7243d2ba2"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "aa9bc4ecfd2881096dad25fa7acbdb45ed076e7e95894f45639b4bbad1f40a6d"
+  }
+ ],
+ "5512": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "5fc1a37bf95255a1f873002843865fd1b02eee6881226148d70d60ecc29e8db5",
+   "rule": {
+    "type": "hand_level",
+    "condition": "clock_name",
+    "name": "\u7eaf\u767d\u7684\u613f\u671b\u4e2d\u91ce\u4e00\u82b1"
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "84424e1ef23250a8b8f3535c144d541d111084336111ef6d4380af79b122b5dc"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "a5b5c8c57130b3ac82c9da5f3abf255019a8ccbeabf7e49c87827652043b614b"
+  }
+ ],
+ "5514": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "72112a0bb60af875c66b58dfb8dfb752c5a4e94d176c4dadb3889e66a6ec0d03"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "d600234a6d0b2342f751ac396ffe744620e057f65e91cf3faadd6d814fa0ed30"
+  }
+ ],
+ "5528": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "a4eaf46eff5c58615d1a893e7baf75a795ef3cc5ff09971b72d77eb6d8f60df5"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "1a10ebf271177d92ab25aad1a928a0c2f475f64fac3479aecad445d41cb9d75c"
+  }
+ ],
+ "5538": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "0ce0bcb2a8815dd328574e3dc965c1fe50d88de317db19bc08b7f3f92e0b8ed1",
+   "delegate": "offline_battle"
+  }
+ ],
+ "5540": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "2b4d312e56521b5f5203cfcaf403b8e4de5b9476bd3f0d98c1fb373354f986cc",
+   "delegate": "offline_battle"
+  }
+ ],
+ "5544": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "866863d5e9cc1f995297972a8c2098fa1a5afa71f670d7a67f9b949cb9674b82"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "dad1e92036c0b0ea6377b0643ef51695d61c35b3e4d6760ea4407891f6ee24d1"
+  }
+ ],
+ "5550": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "b784e557d9c3de671469f89859d0a0ff14426769f4c893fbcca3e46438edb0fd",
+   "rule": {
+    "type": "hand_level",
+    "condition": "four_name",
+    "name": "\u4e94\u6708"
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "126efc894f6cb6ab8ee00ddd9466af436a8e310e8ac1d531fcf3be46b4057b4e"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "17cab680911c6abb136eb0e96cd59f4c5dc9f0714f57a93bc985fcfdbf0c7894"
+  }
+ ],
+ "5590": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "37b04c58d4a97e5659ffa480d16c23021524e76f6d12c2fa097fe4a147d6c21c",
+   "delegate": "offline_battle"
+  }
+ ],
+ "5598": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "f84c3a0891a25b52f36f88d3e764506c384f5c5117c1c575b365329b00d7a1a7"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "6e9fab91c18178ccb76a3ac60c2617ed2c6c2aec92ba99b004a0f31d29c4efdc"
+  }
+ ],
+ "5606": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "2f479ea716321156b71dddcd7b3b988d45e78dbc46b6e22f7d476108e4f0a4be",
+   "rule": {
+    "type": "hand_limit"
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 1,
+   "sha256": "b86008f2afd938cdd615e5736a22e5caefc48db66036e68555d072aed651dae6",
+   "rule": {
+    "type": "power",
+    "condition": "assist",
+    "amount": 500,
+    "own": true,
+    "min_hand": 5
+   }
+  },
+  {
+   "slot": 2,
+   "kind": 3,
+   "sha256": "3cfa59d8e161481dcd0a2c35721bcd05d45d64dc6f6dfc34e36532b3742339d9"
+  }
+ ],
+ "5610": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "b56e16308c312d69d493124198474e0da1b28868ef1adfe34bc9b5bba8266a08"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "eb42ae010ad44ba3bfcc7ac50e230ade532e558c7394bb68e22a7d80f29b9da9"
+  }
+ ],
+ "5612": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "001183a95c1ad3bc8238f04d272de39a95973a5199330a207e72a90b6b7d665b"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "aee980ade10d81b29e444d4b96e1fd4a6f9f5722ba25ae7f9e3628e79d1600a4"
+  }
+ ],
+ "5620": [
+  {
+   "slot": 0,
+   "kind": 3,
+   "sha256": "d1f48edf5853c40d17a808a9b350a407e7fee597c6366489215e541a6e38c496"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "47f63146434436ba28f9a924a6e37fc20f8675e9792fc555df335864aca357c7"
+  }
+ ],
+ "5656": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "8071e332f245a89771262e1a17d9a946c4098160b6d03c00b068aca9fd35a489",
+   "delegate": "offline_battle"
+  }
+ ],
+ "5662": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "abe840d81084a01add2b3cbb2efa6678ee593f8f20d53aee2b50006523910126",
+   "rule": {
+    "type": "hand_level",
+    "condition": "four_trait",
+    "trait": 14
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 1,
+   "sha256": "2924e11b336912589af97ade96d29d1f34eb0adabf1f9a4bd31b80ab2d254291",
+   "rule": {
+    "type": "power",
+    "condition": "all_trait",
+    "amount": 2000,
+    "own": true,
+    "trait": 14
+   }
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "b65dde5bcdbb25867755462a27e8f4e2c69db89102f9be64e87921598624890e"
+  }
+ ],
+ "5692": [
+  {
+   "slot": 0,
+   "kind": 4,
+   "sha256": "be99252467baa1558c1ef7580f5a4efcbab7bfcc1197494cd4ca4d22e030f08c"
+  }
+ ],
+ "5800": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "2f54f5d73b9515b00390e6ee81a9fccebcf58c859ef6951298b2c519ad0ad20d"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "48775542c6604c511aa2c5a55ff95cd579ec05bee6d7b557827559b6acfb6910"
+  }
+ ],
+ "5801": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "60c0c261ae4318cfb922988019d37cde06d79392e9b355875ee840ecb7926632"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "2edaa09a26afe0f35ac54f03c8c3215ada3726fa5f86ea58edead466aba29711"
+  }
+ ],
+ "5802": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "8bc604654ce81905c203efbcd981b502e773e053723426d9595e79c26b06ca06"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "a5c106fedd848e22fd84802b32521116520ef32bf5fc01787f8578a5fee4d2ad"
+  }
+ ],
+ "5803": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "dacbb5bbabd5b135807f14a726159073e3fe9cab1bfe6974947aa923f428d86d"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "0dacdb0290fd3ad17258366b605ff32dfa199fcadf370933a88dc4288037f08f"
+  }
+ ],
+ "5807": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "06d7689eca7e0197deb8cb4b5616bf5efc4c7d2dbe9ce51f27bd0715cdec8d1f",
+   "rule": {
+    "type": "hand_level",
+    "condition": "four_name",
+    "name": "\u4e00\u82b1"
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "7fb7d1488a5f0a9238d22976637c6e82f39e641b04927518fb000f3deb1cd1b3"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "5035b91f039c6cb0192a9bcb65fbc2683c7f30212e87a328dfb9456fbb80d9c6"
+  }
+ ],
+ "5809": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "374ff5f885596e9d3bd7604c2c42ce4a98f93b4ac555d3c7570d676c8b91b5a1"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "9f70580d2f0d086f2e38a6450d986485ee7b79241c1a81a6b1e9b5ee25bf70ed"
+  }
+ ],
+ "5810": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "bbf2397444afee0d4c3c52a9c5bbab304564938641e7c06164543c51c4848a3d"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "365033caa7fceee355d723c463efc43a79bc43597fee49d2d2d97597330ae57a"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "c88c9bde097bcb5dc4b46db5464087998bcd4d5c72893f85b4abbbb9cfd8fe18"
+  }
+ ],
+ "5815": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "4664317f0f03f91762c6e8435d0a7f96fe1ed566a0004163aafda02c0d02d495"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "8cd8677f21998317ce2163bfca9d0812b294b9581177ea4edc1c9996c81cf0d4"
+  }
+ ],
+ "5819": [
+  {
+   "slot": 0,
+   "kind": 4,
+   "sha256": "4bf534a4db71bdab857fc43bce16c04b077e5d2ec72dcdac4c4c0f2b44c05ca5"
+  }
+ ],
+ "5820": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "196b4e34ce133cde4fb96652caa4daaa78716c88ebacef8cb834580fcf0e40c6",
+   "delegate": "offline_battle"
+  }
+ ],
+ "5823": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "736807d45a7c3e3e7e9ed0c137481c6ec2503d99c47395dba2733d49f6f289b9",
+   "rule": {
+    "type": "power",
+    "condition": "other_count",
+    "amount": 500,
+    "own": true,
+    "trait": 14
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "599fd6b6fa0cafb25b524f993f50a6700de5eb1842e3c1ded97b7f521890eee2"
+  }
+ ],
+ "5824": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "7e7120677206154cfd30c46eed256bd23ae2131bbf88954fe156d181997d4072"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "f3a0ed7ea8591fc534e77fb0bb00d19b84429ef08ff221b23e229c847b7ba20e"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "a4418f3a7c8779b42a84c005235bc98ec77739abd367e8999cbb65b5e04a27a4"
+  }
+ ],
+ "5827": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "946b292cc07fa1f3579e3fb126822ebd4a6512dbfa5d0117f23ac9d6a79ed009"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "05a8309231b28703b5275c1d20cd3d2c5748293614c932d0b6b9f160307b9374"
+  }
+ ],
+ "5834": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "2570ab9335b9f6845cc604588f61ab4209b043b9f17a442fc9df960364b2c57a"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "b45b2afab06c420773e3f9584bdd33728ce9974424efe0b808fb5f450aa2061e"
+  }
+ ],
+ "5838": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "0434663b7d999ab9df6731e7f831cb30f718c2ae6bc0df9da22013aa613aa746"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "5b942dd3b97fe9d865a2b4ec74d3d1bb51123f590b7f9250e00512db7d5bc187"
+  }
+ ],
+ "5847": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "5cf1d892bd1cff0fdf77a8be7bd16d69679121556f2df0dbe1da14aa648b4bcd",
+   "delegate": "offline_battle"
+  }
+ ],
+ "5848": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "7bdeee0f0a7905cff54c8e23554effc721327440b9f8cc464caa1aa7872ec70d",
+   "delegate": "offline_battle"
+  }
+ ],
+ "5850": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "2e1e1f02c977495b944f2087b1cab269a6980dcd5612c66912776649a5b2f2c3"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "8d2254c11690310e63650a5751aefdbe2910584920b67f76b78e6c6fa4c09ea3"
+  }
+ ],
+ "5851": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "2db842aa560d2535af2ec7b7720289ef29cd627e0936de5b8642c97531ebaa52",
+   "rule": {
+    "type": "hand_level",
+    "condition": "opponent_level3"
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 1,
+   "sha256": "c6dddb0ff7e96d812e054ab6c1c7915f1a3db3ded2523fe2c56775547c55ae97"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "54826c2b9a9c86ebba2a487482049d4ab46a3e6db329126493983920c23c1a7c"
+  }
+ ],
+ "5852": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "c8ed6907c426a8f2ec80b0d75200a5741ad8a5d3ae6a5af3ff1b0ee462726078"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "f0aa6434d27eb9951efceaddb6b1979816d9c614710d4eee1d27ba0c42f5694e"
+  }
+ ],
+ "5854": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "f53a6d288aa3897f5d0d9f33c44a0efc3e00a7e2395499c2dca587afbe8285c2",
+   "rule": {
+    "type": "hand_limit"
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "070ddd4943d9e154aec970082e0451e3415c6991cb09a2e9728794979395e119"
+  },
+  {
+   "slot": 2,
+   "kind": 3,
+   "sha256": "88e36cef0010f24f679614b7e96c64c0811079055ba7f7a8edd5bfc5db637782"
+  }
+ ],
+ "5855": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "7ed4d13f75aaa0eb045a0e62c1529de65007dc0711f84a57603f54d0f8520f2a"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "6f0c688333a7674074e6088163545c3f4034d397b59a6f602205bb083f1b2ac0"
+  }
+ ],
+ "5856": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "d1c1d81e2805070d83d1bdbdeedfb6bf727684bd0f99fa76cab9ef4a14a7fc82"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "279ac6d62599465719a4b0028303d90ad87be9b51977bed40d448ce8e4bfd87a"
+  }
+ ],
+ "5857": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "ff13a7725deff9b041ab8af7103872bac7270058d025b100f5ac07c146576c03"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "d43e83794ccd390fb019d86eee9f6be2708979037fdf63b0c05eaff4c63bbc5e"
+  }
+ ],
+ "5858": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "2fa0d97869d7a5fd09607b0308b09d2d22cf58c82e00bc0bac9179bbb4597e90",
+   "rule": {
+    "type": "hand_level",
+    "condition": "own_wait"
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "486a5288d77aad5a4b0f0942cfd7794c57e2201d3e9b042400581296658a742f"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "cb8a837ced1a802c1d7f38429a7f870883b3d839bbd41f5752d5faae104faeaa"
+  }
+ ],
+ "5860": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "50d82078b80433030ddcc45d091ad3b1fda66be705b9da833a80f76f17ae9cda"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "60650e010c02bbe30e5be99e2623b25f361a02121a9992ddc1bbae48c3a9ab26"
+  }
+ ],
+ "5865": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "d33b2aa54f3fb4c6887a1f62ee1bfe996eb184c510cd29c97d952946052e732d",
+   "rule": {
+    "type": "power",
+    "condition": "allies",
+    "amount": 1500,
+    "own": false,
+    "trait": 14
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "198e4912a1b5ca9991e73db397aadc8698dada189838f5c9e3f66c2bd07ee434"
+  }
+ ],
+ "5873": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "04c58793ef4efc64eeefa2ec7abdce5f443e3f78fb8758f4656ef1ac00424e2a",
+   "delegate": "offline_battle"
+  }
+ ],
+ "5874": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "ccdb8a8ed39ba4db299aead973af1ec862a7339d679be1313323792e86fc6014",
+   "delegate": "offline_battle"
+  }
+ ],
+ "5876": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "b4c4502aa4c962967ac3c1856ea12ba203ba6d93c0abf610a8d87c05b43d1474",
+   "delegate": "offline_battle"
+  }
+ ],
+ "5877": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "a39bc8148bd3636dd7d007876a61efe09310875a8f0e3bb2814c41af72a95fdb"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "815e526d63a5093a14a2f34e3eeca223ed9f0132589fd469b5b19cad6def30c7"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "0fec8967a691e4e31897f61dc9ad6e416b7399451394fabbddeebf38e4b1f390"
+  }
+ ],
+ "5878": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "d04d97949edb286ebaf813519748b070b199706da3f4e06b7561c856c62f2c73"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "0ab89360350176965d81b4d62911cb64abf50ced0635b6b6370127a4e9c5be1a"
+  }
+ ],
+ "5879": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "616f638018f41a5be6af492cba9f840e1b5c4932b41a376835157d9eba2dce14",
+   "rule": {
+    "type": "power",
+    "condition": "allied_marker",
+    "amount": 500,
+    "own": false,
+    "trait": 14
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "735ffb093c04c0f03505c46f158ffa5fb84af51dcb9926b2b81572b866ca18b8"
+  },
+  {
+   "slot": 2,
+   "kind": 3,
+   "sha256": "4802b1ed77911f2496826c46bc5083f923391cd060a84f5e178a0c76673de004"
+  }
+ ],
+ "5881": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "9b42226830e2aa521dfabcd4ec37e441d633fd7b133b183744f14db583cb7930",
+   "rule": {
+    "type": "power",
+    "condition": "allied_marker",
+    "amount": 500,
+    "own": false,
+    "trait": 14
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "3167bc31df80df63490dc508b3224b499d04c63aaeac98a0bbdca9863e15d041"
+  }
+ ],
+ "5882": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "a0f4f65854f3d4a40655754793f80a4bc11289b3a124e848cebc60dff38717db"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "b0d752fdb6246cdde7cbb2646c643770ed9bcb2935ee1c6a20a9a6769a075f08"
+  }
+ ],
+ "5883": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "2b4e1f289442767bed652060805c536af050d243f3ddf8d0c3ef0d8f368aa3f7",
+   "rule": {
+    "type": "power",
+    "condition": "assist",
+    "amount": 2000,
+    "own": false,
+    "name": "\u4e8c\u4e43"
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "3d0970df27bed2d8d0e4f5da1233c102262c4d2f43b4f6b899cd9dd5bb69df58"
+  },
+  {
+   "slot": 2,
+   "kind": 3,
+   "sha256": "6a490cc1978683cd61a6779e8c1a9124971e29a8d010713460a2a00c07ed2e01"
+  }
+ ],
+ "5885": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "23abac82dc37a283becd454a0f167e0ffc808c8f3e8002daf0da74850bfe756b"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "b089b264e4ead9c8f914712a02d8b6d62190d692594a8c97899b75762544608b"
+  }
+ ],
+ "5886": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "e6d5ad774b7d0e4585e8770e5f4b0bc63f24429afbd341fa0cae3f49beaf1658"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "d0ca71260c5f3778c1a08ac4b26a2eee77522a62970488cfe9d5fcc5bb6bf552"
+  }
+ ],
+ "5887": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "38b069c79ae2dd5504d65c68f7b7552f2fe289e86dd8ddb857102a016dfbb91a"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "74f5f453024102977314e96414ea8e45e14aed743c1abec315cc2ff1672561c0"
+  }
+ ],
+ "5888": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "271cbe3c3147390826e203f9e5cacc0ba0b1eee25abd3756cea83c5accb3c9c9",
+   "delegate": "offline_battle"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "55f248cb8ae53ede6002beec77db48434837cbdb5a2562d3615d5ed52eb303cf",
+   "delegate": "offline_battle"
+  }
+ ],
+ "5890": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "7a09472ca5f3d7465a7d51796807bec2f64d88ff99dd918b9963888b19129dd5",
+   "rule": {
+    "type": "hand_level",
+    "condition": "own_wait"
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 1,
+   "sha256": "4e3faf2790c02af144a94e772f81e880c1e508e701643491d86d7a4b8a029755",
+   "rule": {
+    "type": "power",
+    "condition": "all_name",
+    "amount": 2000,
+    "own": false,
+    "name": "\u4e09\u7396"
+   }
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "d9b913747ecb5090bc2d1ac5ced44c19edd0d12cd3bfcc85e00f10d784f6b26f"
+  }
+ ],
+ "5897": [
+  {
+   "slot": 0,
+   "kind": 4,
+   "sha256": "31f8e2111f0ced6247914e4ad202b52fb7c4bb9dcd6edaa619f8d3adc0d32d2d"
+  }
+ ],
+ "5898": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "d99457e82988d138d88fa75f4784762f0e99385ac24be32ddefa8680b689387c",
+   "delegate": "offline_battle"
+  }
+ ],
+ "5899": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "6682c966192d432b1245b31dfb7d14d0831c920fbd0a23d8056d333093896d4d",
+   "delegate": "offline_battle"
+  }
+ ],
+ "6100": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "dba75bd69410ec4d313f986e7ed739121fa210369f7651f7062fbb2e0b9ec573"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "fd94653df820b938e88179b537b03e280279b975ee8ae25690a28be6f40566f7"
+  }
+ ],
+ "6101": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "65ca8747f43bf771cbde53ee14da78f2c807948aabd4bdf5d6236540e8f8bd38"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "b5f4653c34eede4f27e54fd04b26eb6d82152f98a7d437fe9deb54aec2b0ba5e"
+  }
+ ],
+ "6105": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "1208238d1ca1b9a6d7884396b8284da33083a6547ca299af37dc9c9cd013b192"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "d47fccbe054f20c6cfb00c6a7a713a2fc4a9337fd329f67547208dec21cb71ff"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "ae2afd1097cf775c4c83a0823b0b72ecc2c691c775732032693ab3d181e58983"
+  }
+ ],
+ "6107": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "60429ce9379b2b40ce951b754fea8cf6a07e5c51a6aec6d0b618e1f96ee03c69",
+   "delegate": "offline_battle"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "d7963e1e0d78d0b88fd3ddd7f7af5fb7cf4bef4991c5b2caf4eb838c448e7537",
+   "delegate": "offline_battle"
+  }
+ ],
+ "6110": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "abaeac3272eaedf47a568cf65c51f14da3c0afba2ab26dd50ebae52eaf289f3d"
+  }
+ ],
+ "6112": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "973dd90510647717f5cb139ff50d9e81c1cfa20ae74ae31a39eddf916df3e164"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "d4b08bcf629f861651fc5897db9cae8ddef2f87059d643b4f51bd325b8b3e5a6"
+  }
+ ],
+ "6114": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "c58c82de93afd73ca362fb9e5c6db3723f19ac23fc0ee0653afdb53ba58c6cb7"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "196fb27ac2402cf22c13119bce7e37df55e9e334e00e4ee63ba9031013bfd7fa"
+  }
+ ],
+ "6122": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "912be23b63ce475d1d35ee55cfd86373c0c851b72ca98a75bb5a9af846565884"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "8ef08de0717e6588254593ebbc9bdc9e05c0036358e6f8b082e2919c006449b9"
+  }
+ ],
+ "6123": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "09fe7789476e7b3dab5dc854c32949d7b7cd43e695456fbf38c0271617c0381a"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "0d6746e05a653e3a922031a21fc199f54396ceeb441789c098351eb6fb94215e"
+  }
+ ],
+ "6124": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "7e4c22e9fefec2160aa613f9ff97b9cdace1d76455af4c1ef7be6138bd05b3d9",
+   "rule": {
+    "type": "power",
+    "condition": "marker",
+    "amount": 3000,
+    "own": false
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "68a303008a355e28e4d46f581439f3219030d9bbb1d075753971f211ff459e93"
+  }
+ ],
+ "6132": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "e87a9104ded038d998f9874990477482a503145b9a6eeff5e295fda7c11cb2e5"
+  },
+  {
+   "slot": 1,
+   "kind": 1,
+   "sha256": "8c4e5f92768d9739c497180331062cf03f19146213806cbba60c75894bf79435",
+   "rule": {
+    "type": "power",
+    "condition": "assist_level",
+    "amount": 500,
+    "own": false
+   }
+  }
+ ],
+ "6135": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "fa9af3fab82520724e7cfb83015bbb0ffe9941f42109d5938717d57d34e2e8c9"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "fff706923c291edec374a0fe4c94e3e9f1cf919bde17dbf6770ff32d3162a5f5"
+  }
+ ],
+ "6136": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "18f0a3b361ab748fd2ef6017125f37ce6105b06e01a781fc8f82b11fe8cd7907"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "a395506b73c4287ad95911d44c3b92a8dda03ab8a7b3e499e99b407682f12839"
+  }
+ ],
+ "6137": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "1423fa6dc204732019815cfef02e8694c615b8a36be143d1f75b65cf92eeb070"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "fea16def810c17917a20964a5c9b1e4cc8b192924298a4cbfaf4b7b179eaf377"
+  },
+  {
+   "slot": 2,
+   "kind": 3,
+   "sha256": "60112bea9d59c5d2d5634172bd1717fc2b0849d7dc23e681acca21c229385fb6"
+  }
+ ],
+ "6142": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "7b6bd0214c9093d3824d14da15530183a0324dbc38ef16ac543fc2c0afe65a08",
+   "rule": {
+    "type": "power",
+    "condition": "marker",
+    "amount": 9000,
+    "own": true
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "0eab71fdc7b9431452986d108c9fbed56126f7de0453fb5cd5c78bb135e9dccd"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "0ee2df9369897e60c71bfe8132b856afb37ff01bf68f734f872e16ddcaa207df"
+  }
+ ],
+ "6144": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "9b13bee5eb48d4cf35cb169e7bf75465ee2daa8aadbb7fe70ce8ad5eb5afe126"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "d114d07abea37c57ae836850d4496d903467a9738df7dc5f11959748e025ad9e"
+  }
+ ],
+ "6201": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "8c14a9a44c66d69dd7fb813f49f8e3679d545f8ec70e48ff2e29cc676389c4dc",
+   "rule": {
+    "type": "power",
+    "condition": "other_min",
+    "amount": 2000,
+    "own": false,
+    "trait": 2,
+    "minimum": 2
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "e981c32a16796eecee4e6fd3d8c37f36e14f6ec4c9946f20c4e16f5cb80ea6a1"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "396e8077d6c7fa3c75e76e09351b58b32f1c7414aa6f8e4c6db29e4a257ef256"
+  }
+ ],
+ "6213": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "7660256d0d9678a39b53cd58c09783bfb07f5f5fbd15bd88fd3d5adb6eebb4df"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "ea10b3f6fd10c1f3a2f9b37fb2152255cbcffa0558bbd51f532c815758be6581"
+  }
+ ],
+ "6222": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "096f263bb34633a1633c585a9e90cdff174afdf2d15f0c9d507be14f9d277f87",
+   "delegate": "offline_battle"
+  }
+ ],
+ "6253": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "6981ffe97d07a7ac83461c5b177c86a47e76deead005b6c8ea1eb65ace92c1a8",
+   "rule": {
+    "type": "hand_level",
+    "condition": "four_trait",
+    "trait": 2
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 1,
+   "sha256": "e3a601cbcb9311a93d3b115571864060195e34316e247c4ff7096ff3d775fc6c",
+   "rule": {
+    "type": "power",
+    "condition": "other_min",
+    "amount": 2000,
+    "own": true,
+    "trait": 2,
+    "minimum": 2
+   }
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "b9fa243f2d4bfbf05294d2f83b9518653579ebbb1b4bb2f7f1a2cc66fbd30b57"
+  }
+ ],
+ "6502": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "d1497c6a5de2995c1208cc6e4a992f1b951b1a3ca88c416b3055008c8c067db0",
+   "rule": {
+    "type": "power",
+    "condition": "all_trait",
+    "amount": 2000,
+    "own": false,
+    "trait": 2
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "1ce367862f4dabf706089816b25c2f112dba780e493ca1bb6a28c911d641b352"
+  }
+ ],
+ "6507": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "3996d9a769dc792a2d73a0b56916c2619c731455dc908c052931ee9bc6e651d2",
+   "rule": {
+    "type": "power",
+    "condition": "all_trait",
+    "amount": 1000,
+    "own": false,
+    "trait": 2
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "9b0c0adddb8db1ce7f22cdc11414be6ee732d1782153258b7651a4aee6ce3c7a"
+  }
+ ],
+ "6516": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "00ca9d26f2f046a0add7a4bb42739afbffb8319c911f0aad77f850bb7362b8c9"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "60dd384ca431d904ccbaca1a15bf027a8785c0d77c8776f9a667026ef3bac81c"
+  }
+ ],
+ "6534": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "ef974819e03ae68985a1bd60976183e32e53b83ccc6c9b92f30e38f07094d246",
+   "delegate": "offline_battle"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "ab0d9230262b5368631af1cc2052291e621085568fa63959c9c2ff91c3ccc9d7",
+   "delegate": "offline_battle"
+  }
+ ],
+ "6538": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "cec1e77ba723c1dcc32cb23c4d0987c24f7d15bc40df5570b0f3985017f8ca6f",
+   "delegate": "offline_battle"
+  }
+ ],
+ "6628": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "26be5799a20468399f76cf4b932f15ece2171de3effd2b7e383b99a084715f0b"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "9be04595af6463c5f0b48e86cac797e104b884cf2491962c6f9cb6a8c9127423"
+  }
+ ],
+ "6642": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "e6f696689361c1dec4123df210355961d09a945550aed4cddb5d97ac6f3b71de"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "f3907db8818a8d382314291821161e3b0f5e0f5f71204a17f2c9e942592f87bb"
+  }
+ ],
+ "7024": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "6c2d76bf08e5ce084e38c87c525c29909657cddc8f0f98b6189204b46a5d60c4"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "0723340bb443ecb9d47e75c7af05f68eec808787c7ce284d03eea1dc4c74016f"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "cbc9331fa1fdfc83e9db785d51c18bf92cd55f5bba3e0864ad97e34b393ace46"
+  }
+ ],
+ "7136": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "d49de1fe8a82a1d5a4c84c6aa7a9f54c3d1e7f1b2eceeaeb2c3ab13816bec0be"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "a4ad64a118227ae42f4db40ada4c9d5bd9460100712daf258f45bdf672d6a077"
+  }
+ ],
+ "7202": [
+  {
+   "slot": 0,
+   "kind": 4,
+   "sha256": "b522d9a6eb8cfb41a8fbce8f3143cca36e384a33517fd2e937ad5eafa2f72718"
+  }
+ ],
+ "7280": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "d28d847155fe4f7ffeb127d7cf9c3da7b25923bdf3aed98738f98eb138e9cb3c",
+   "rule": {
+    "type": "power",
+    "condition": "center",
+    "amount": 3000,
+    "own": false
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "87b2fb6fd432612143d8ed7bad691d883abf1949cfff9720a6f7647e7b808a15"
+  }
+ ],
+ "7291": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "5b4a240e6e9dd819492308ab1ff289880f366123538078bcaab1ddc966b888fe",
+   "rule": {
+    "type": "hand_level",
+    "condition": "four_trait",
+    "trait": 33
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "93e60812200c433c9bb177ac54ed39d801e1fb725ae2886627a5d4e51e53dd67"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "55dc65e1f6b23778010fe091e29ce1d242fb62faa7bec6b848004806a52bddae"
+  }
+ ],
+ "7311": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "27fa4c955ce2dabef7eba79132bc78e6a0fc101bd7812b4b7d644b77186981b8"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "8fa0e7342e961b26bf406d12851781a99c680876014131d2eaa8b5f667ad833b"
+  }
+ ],
+ "7315": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "486960a2a07c9515d1fd5eb9dd51f8e02a61a62cfeb2f5fb9714a88a0245f47b",
+   "delegate": "offline_battle"
+  }
+ ],
+ "7319": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "f04e3fd287e01cb53062ce6066819bcbd1ebb8f5442cd74e816621f865350a53"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "a0388359063db9fb9edfd3e3d68a59d950a6076164474fe13e1ea58299f3c0d7"
+  }
+ ],
+ "7500": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "486d3a9a1c28dabe1bda5088770e77dd0e733e542fa3202e997f3121358fc05b"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "90352c1d3efca76096cb9ed0eb7653aeef4d11470e67625b9be8fc7ddd89450d"
+  }
+ ],
+ "7503": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "101888ccb4c91ab7652e20b6b0d7cc30fc64a7a4ce338c730086005c8ef81219"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "c3d05e926bda7924ce955669f262900953cdd8efaf80ea4b32800ac97fdfdac2"
+  }
+ ],
+ "7505": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "0e6d94489080f922ce05a7b21304517ce32a07f8caefe09b335fa4c0ca287750"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "b11b1df1ed13e6e0e126aed28efb32f251458885b93a209b8ed2a664d62fb86b"
+  }
+ ],
+ "7506": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "778f205af3ad34987bfadcd228f764212a95d921a4f070e983317bade4c03e4b",
+   "delegate": "offline_battle"
+  }
+ ],
+ "7610": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "d6b864fecb15e81113dcf570010a1eb1c86dabee5e406c5f67635c5a173e5339",
+   "rule": {
+    "type": "power",
+    "condition": "always",
+    "amount": 5000,
+    "own": true
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "806026e815c69ac46e74132e4e11a7c5822217ec8cdaa02a862e7df5614ddca4"
+  }
+ ],
+ "7611": [
+  {
+   "slot": 0,
+   "kind": 3,
+   "sha256": "7422cce1b78147fd6c25442a3fad8d2bc462b08f82089ba2974019c1ad543dc5"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "34072cba87941d12700fedda40bfb6b27a5ef5b33f443f0af0ecc81a619be268"
+  }
+ ],
+ "7650": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "e4e55ccd68e81c5a3b29b1cfa8952442cb33c4f5208ff2611cc98a6da5685dce"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "d3ea9d47dabad2927c1baa42c89738f52b2041d248508525fd573f061945b198"
+  }
+ ],
+ "7651": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "1ee3d862f5df8dc93cf293c85ccc4f8fa7583e2c5c748e552c9916b1b9c39e93"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "314699e0f9c62402b6dabec497256235b4f17eb9543926a1427e7eac31ca769d"
+  }
+ ],
+ "7720": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "c287ebd40b8df0d4f393d6428b37045e2ba97cfa9ae1a02c27634afa904dc44e",
+   "rule": {
+    "type": "power",
+    "condition": "other_min",
+    "amount": 8000,
+    "own": false,
+    "trait": 33,
+    "minimum": 2
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "05d1a2f5451b02c9f2317f2563b87190d16a24eb35dc8609d75b4454a7fe4468"
+  }
+ ],
+ "7757": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "e361d77e8d64c72c7197c92372a81236d9c523e18ff51c5c8bb5e089f8eace26"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "f9fefe272b2000b0d71110b5eb320a1321ef5a79339e3ff7427a3c25c11fc22c"
+  }
+ ],
+ "7760": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "42f507045f7f0e863007f1bc88155d0d3cbac3dcf5ce86c2b9f57cb433385bf3"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "678218876580a5254a6b756ff0f52ee1266820fb4bb43acb032325994e2c05ee"
+  }
+ ],
+ "7773": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "3130ab46ddbe012c22ec73d46412f8420cee61a66947ea0e22709e4570c8b6a4",
+   "rule": {
+    "type": "hand_level",
+    "condition": "two_wait_name",
+    "name": "\u590f\u65e5\u56de\u5fc6\u97f3\u7075\u9b42\u5b50"
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "88f808ff30bf0ca603fae5dc27b37e027372cbe11e0c8006a4f8072011680ffd"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "1529599f9a510d28df6f91cf9ad9e811bf31677a2760b3bec620e1dd3ed972d5"
+  }
+ ],
+ "7794": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "4ba4b8a811a6b8f5c012df51ab981efa68932d04ce4a6e249bdd3e3fa7900a03",
+   "rule": {
+    "type": "hand_level",
+    "condition": "either_wait"
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 1,
+   "sha256": "7895cadc4aa2bc05d6237462a82593c4632625d93e0f1a409d6a10f1f6d98841",
+   "rule": {
+    "type": "power",
+    "condition": "enemy_back",
+    "amount": 1500,
+    "own": false
+   }
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "5b02bf916ce65b6d2fe2be2d99905750f513f2325ccfa76a24671dc03c92ca73"
+  }
+ ],
+ "7811": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "e1ca44f132885d4f19c5dc882a8e53839c894d6be8a29b4d67d5c068eaaa3448"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "87625998b3979bbd5a6e6852eb97cb53c7ed6e9377ca7caa71fd36d7b6cc706d"
+  }
+ ],
+ "7812": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "d5fa844995d1391ccbe8366dd95a2ecc0db49eb0f2c7b2d475c98a0c9245a7b6"
+  }
+ ],
+ "7828": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "de008f2f322340b6f547dfc31c90e868ba37ccd5b051f91acbd1f69db9ec4aac"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "c41660db4da73da94c7635acb1a04bb1962d97448975f5813b8bdec8e604235f"
+  }
+ ],
+ "7829": [
+  {
+   "slot": 0,
+   "kind": 3,
+   "sha256": "f5e63c55561c37a2a19df78a7d96830a9709daa31af01c5fcca530d79337a81b"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "1539650c2690cf3f1ecbfca16b883d01aa963679ae81be56c375f8fe8b631f9a"
+  }
+ ],
+ "7837": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "a1ae051faf09a6990d85ab21276e06ad144137bcfd611d506b3d0e8bfd92e0b5"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "929383ba40478ade75d1e4bbc7a7514aa8070ac91c1a4abde4419d970f971f55"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "3ecbf776eb846ad92426ef754bb75db36bef17d46c4e5b2c13d83bc26313171a"
+  }
+ ],
+ "7838": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "942f9787bfc5607ab8bd1a629afcbf4431ae692362062a0b6497e430a9a8fab5"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "7974628adce66e1cac0d541574a269f59d4ff4a5cff40d97c72908bbdcbef5a3"
+  }
+ ],
+ "8086": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "eb870a9874ad3a5726bf893803bda14a7e5b54d5b24df09b2c769f481f50caa7"
+  }
+ ],
+ "8097": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "e74ce87dab2abd9dd11e7b75e7d2de55b6263952af98bd23feb03f14b8d8dc94",
+   "rule": {
+    "type": "power",
+    "condition": "other_min",
+    "amount": 6000,
+    "own": false,
+    "trait": 2,
+    "minimum": 4
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "74635596e6099fea61d11292bfce2ee168a7af8045eef2f146194207ac823386"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "61f6f34a0d7c2a8ec519eddda2400be66bfe656beb51cb2a93828285f27ebf40"
+  }
+ ],
+ "8105": [
+  {
+   "slot": 0,
+   "kind": 3,
+   "sha256": "e17a7bbca88923055cc647eae8a7ae2c6d0213320e94188ce5e922cb03346262"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "f9b683b769e55e0ae08ed6f15e28a48dbc79816176f26ad548a8fd4c428f30fd"
+  }
+ ],
+ "8111": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "15465aaf775627d32754b8ff86ecf40b82a7d7045e0cab2044822099382d13f7",
+   "rule": {
+    "type": "power",
+    "condition": "marker",
+    "amount": 2000,
+    "own": true
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "278f733b54a1ccdd60b9a5c4055f4341ab4211ac13217d6f4fffdffb71964ac0"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "79d6aeb3b014c0aa781c6e7450816aaca51561cfa89ec2a67921846f4564b464"
+  }
+ ],
+ "8135": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "7c6c53f65c52be68946fbd15917ff9b6e03e026ec2706099b65446bc4128a351"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "83b853550b125af5677ebbbd9c71117a0e79c503db3f1f8874f357059d00f16e"
+  }
+ ],
+ "8137": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "a0766be943beb65c453885408acc383116866df93066e46701a3b67a8f09d2fe"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "3cd016db48fa0697fb4343c01cfcc792e5abfc8b931784837970a066c8c07155"
+  }
+ ],
+ "8165": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "3ec171e8b5f81d7fe989aca8faa8f7d12486130d472cccee476a17a755d8c683"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "116576c06f7774aa7fda213aafd890b35bfcd4e13223d36e082a5c3f59032106"
+  }
+ ],
+ "8167": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "021aae303e5f88585ab33f20f4f5f6396d4c8f591752a06ab021f6357524d809"
+  }
+ ],
+ "9054": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "55adbf0aa90fcc4da4c5d8579ee8b617796e0ef96b0ae92949a6ae57dd4c3ea2",
+   "rule": {
+    "type": "power",
+    "condition": "assist",
+    "amount": 500,
+    "own": false
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "ee0a71205436d9a69927d751fa6a0d2943628365a0615f5ef751b3cbc077b6cf"
+  }
+ ],
+ "9081": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "38deef04853093bf0f87b146bc133fae65f0029519a85c4990acb7f9d3c0ce9d",
+   "rule": {
+    "type": "power",
+    "condition": "assist_level",
+    "amount": 500,
+    "own": false
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "24d0f66433c4b4516c312be0e4bf90dcd6b905b1fbc3efcab8866592d8e721d1"
+  },
+  {
+   "slot": 2,
+   "kind": 3,
+   "sha256": "987b03a9b486fca4e9665ad70aad87ae572281662f5e7b14f5db08f360a9a2fa"
+  }
+ ],
+ "9132": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "5f2aba856c8cb264fbeb41e8bb96b80e4e2a425e5f6a475242d5643a9126e269",
+   "rule": {
+    "type": "hand_level",
+    "condition": "own_wait"
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 1,
+   "sha256": "400ef7b34f5224a0f0ef75adc257d8b6760d10380274c60044b6b7f2ef7d876c",
+   "rule": {
+    "type": "power",
+    "condition": "other_count",
+    "amount": 500,
+    "own": true,
+    "trait": 135
+   }
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "ce0510dd1a0317d6888b8cf685c108db2d1040f985aec3ed19ef46b6616c2b38"
+  },
+  {
+   "slot": 3,
+   "kind": 3,
+   "sha256": "912addc0e327f63218e0fc2834d358e9c0246551612d9bca4b5eedccda157651"
+  }
+ ],
+ "9133": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "2639a7d97bdf7531e88cd5a93dbc1f27d8e4b8dddefa8609ab35a29ca644dcf8",
+   "rule": {
+    "type": "power",
+    "condition": "experience",
+    "amount": 1500,
+    "own": false,
+    "minimum": 6
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "8c54678fda0133fe9384829754a3e571b7532e712943be6e5b7c66d21c81e5ac"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "7920a8be231432e46b8377d8e80023f0aabd85f9f2953212986ba3b91395227b"
+  }
+ ],
+ "9159": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "e1044a741ded41bd31b0a0cc0cb41bf4cf5cc34b5d774927bfe5d962adbc1be8",
+   "delegate": "offline_battle"
+  }
+ ],
+ "9212": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "203a8e4b8acb8ccd8a8b2fabbeccc3e202ed8cadd7ca784a42111d444af19675",
+   "rule": {
+    "type": "power",
+    "condition": "other_min",
+    "amount": 2000,
+    "own": false,
+    "trait": 135,
+    "minimum": 2
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "af75784aa0078fe7f553adab2cb95bfd5ec179a95c4711aa76c4de35f755f1d1"
+  }
+ ],
+ "9213": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "e3bc9d7718d17bd0e9e9a2d75f706e334e97e7599b3e9010503cf57310497b18"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "9119cc8d6014ba278bba8b23b495b768c521300f3b02bd365b76b8290867e7b0"
+  }
+ ],
+ "9226": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "a49b62307961a80a6c83fd16fc3087ae7ebc11e9f20fd55ae035c220845e8bc2",
+   "delegate": "offline_battle"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "be3ee1db335c0abd4d8fb45d97533b3cd7e19727c07c0f7929f61b602e472b76",
+   "delegate": "offline_battle"
+  }
+ ],
+ "9241": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "f97ccac83c9fabdebef54e8db881ac67913bd197788ea1f773048137358b212d"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "f581a80eabe5b11134f485e58eb18f4e150f3243fff3408fe4c3baead2c32bfa"
+  }
+ ],
+ "9246": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "4117e28151fef11a6dca832840a89eb1a3a36382a821b81c9e695a7952f0d090",
+   "rule": {
+    "type": "power",
+    "condition": "other_count",
+    "amount": 1000,
+    "own": false,
+    "trait": 135
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "b1ab0fcc204c60c2a9482ad1a6331acf4bbaf6fdc4d2b489575d3b4bbf461735"
+  }
+ ],
+ "9278": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "aa37c7ad4b709c4ba06a1a8f85ad6370d88007e3350fce4769b4053f88bc2da9"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "af5f45f96a11078f17ffc2b931c99913c293e486f33a38c63c57f48a0ab06814"
+  }
+ ],
+ "9279": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "7bd1bf475d7bba58a244319e03818f1b90fa512f80994db65bad77bdbd0d1156",
+   "rule": {
+    "type": "power",
+    "condition": "always",
+    "amount": 1000,
+    "own": true
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "5e0f645d31cae627818d9251ca2f4ff1b90abbef2e6c7062d30e27c4c4518aba"
+  }
+ ],
+ "9284": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "8c443b9819530a369117e3a3f6afdfd8da6667bd9be3da3f68100c4f8463ca34"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "6e8dbcf9c6ab7e9aae5d7a88de751513358662fbc574e1f9742a015f271e24c0"
+  }
+ ],
+ "9287": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "5da7c17fe30d079423aa74c0d1544d94424c46b6128a4fa509b9c4bd4aab7fdf"
+  }
+ ],
+ "9295": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "033bb723864ea4f1c5ef80cd4ed70392b504ac9f5bb2cb7baa8873d016c9aa4f"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "b6e945f34c104798564428e4ae7832039140bff90e59d7073ede0f9a1881b592"
+  }
+ ],
+ "9301": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "5893381eead58cdc8b7fb29d5913e338044b35105eeff732fda05755d56709d0",
+   "rule": {
+    "type": "power",
+    "condition": "allies",
+    "amount": 1000,
+    "own": false,
+    "trait": 135
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "279abfaf102712b3151d027248ec5fa489a02164949b3952f6f3c8ce76e3b82e"
+  }
+ ],
+ "9304": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "b7053ca27375aaad680f9bdff61a09a7aa7405adee83ccfd7fec9374e4cf4b96",
+   "delegate": "offline_battle"
+  }
+ ],
+ "9307": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "d99d103b4f98c88d98942273a5a35eee1ae9418b97485b4613ff5a32ae18ae1a",
+   "delegate": "offline_battle"
+  }
+ ],
+ "9400": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "83c32ca02054dab53b8690c845353ff814f91859540f02940e2b9595617d8387"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "67f5f7fdb430a777f3783d528a1eee98ee473dcda319f7bc9bf056f41b7ccd49"
+  }
+ ],
+ "9401": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "538ade72d44618ec7b5323e5678be43f58d16143ab8386940b3418dadc4a071e",
+   "rule": {
+    "type": "hand_level",
+    "condition": "four_trait",
+    "trait": 217
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "9a19557ede34e8666380fb24bc159d5cb73a4db5a163cec2b218c194cc91329f"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "cc5b4ed2c67a7d7ff36c41380d8aa04b3f6ebdffd6dc3bfe9c847fcc93b0ae06"
+  }
+ ],
+ "9404": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "bf892a72939d5433426d92256b875ff4000ac63933d03fedc217104f024829c3"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "2b9534a6bd38ef108b33a2dc9fe52d7996cc8b6dbb593eecde2ebff8966aa542"
+  }
+ ],
+ "9413": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "fd1d15e9ecb6666b2bf47cd30f12d22658d139a0f1325415f349a1ce7679f5ef"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "df4a50c81ee7b8526116bc72cfde8a1793bbb39263c7614e71ae4e38e7e7e322"
+  }
+ ],
+ "9458": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "77ecad622606bc234c5a634acfe6085f91f7e5cf671594edde95d4214c902111"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "18499179d5583e12ffbf956c0cf9212039b0aa8f0b0af92c99f103b7708656ba"
+  }
+ ],
+ "9459": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "11114d69064e68b12dda3f7f8edb6d3b6b6c00c47d42a2b933e8975eccb78f16",
+   "rule": {
+    "type": "power",
+    "condition": "all_trait",
+    "amount": 1500,
+    "own": false,
+    "trait": 217
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "f3dff68f39de39355c1ee6933e3229cbb4f37bbfaf54873622e48d70795f40d2"
+  }
+ ],
+ "9460": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "0c67fab6a5ca76e77fc0d3b7d60238d1b28cfee7d76f3e4960b826f43e6c90db",
+   "rule": {
+    "type": "power",
+    "condition": "all_trait",
+    "amount": 4000,
+    "own": true,
+    "trait": 217
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "ad487bcb20bf6e9aca353fac0faefb59e2331d51bd0a532e48d2381b9583ba96"
+  }
+ ],
+ "9462": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "1319d6ba7e1d4cfd35112b1ecc9a83866af18b548f5c13910954982304d3a7a9"
+  }
+ ],
+ "9463": [
+  {
+   "slot": 0,
+   "kind": 3,
+   "sha256": "02ac520895d404fe2d32367a8a853d32b425d1e6d61abd76e7ff0c5e16335296"
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "656c1098319930aa8dcac37bbeb002799784e9a66bcc90965eb3646863bc75c8"
+  }
+ ],
+ "9466": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "6112f69b22cecad8fb91eb835c399a09c024d996b1d195579fb53d1fce979f11",
+   "rule": {
+    "type": "any_color"
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "751b96cf21bb2e3e1b09d518729868fffb24141dc812b55c9bb2d8efdd15bed9"
+  }
+ ],
+ "9473": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "d52292ecc52b03b9272efaca4f1e42842eca8e1eb51e84aa48e8f4cfc7c9856b"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "abce9017270ef35b039f4e6d13ad765393a6c1426a377a8acd1d2e1f7f9fb6a5"
+  },
+  {
+   "slot": 2,
+   "kind": 3,
+   "sha256": "68a307d4c4e664a6655dc69bf51095d674220a6597af8612c78fe1fdcd5ad39e"
+  }
+ ],
+ "9474": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "15c6ff0e94ca8a449f1725008c8c3ed7ce6be6e6b128af3ce19149e1a7bc3e1e",
+   "rule": {
+    "type": "power",
+    "condition": "other_min",
+    "amount": 6000,
+    "own": false,
+    "trait": 217,
+    "minimum": 4
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "f0b825cf8747784bb375dfc79d022db5633fb302434b2dc8ff0142e65eb4990d"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "65a154848c19370e6ae3994216b19115da7760cf48b3ac796865552dce2090bc"
+  }
+ ],
+ "9482": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "11fdef59758edc5514329b8f05523bd24f3b941bd0611dd23bed3d7f79d8de9b",
+   "delegate": "offline_battle"
+  }
+ ],
+ "9484": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "db0cd93619ff4881cc4a2a049734542947b717827c2ac1dbe19b6d3a3243021d",
+   "delegate": "offline_battle"
+  }
+ ],
+ "9507": [
+  {
+   "slot": 0,
+   "kind": 4,
+   "sha256": "40fe20bddff3d001dc49ef7f22c2ddf44d69e79a11f057e18e11e48ad68f67cc"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "024ddd7e3da88713ce7786e62ce0dc12f58f160843648da38d61d1371734cf78"
+  }
+ ],
+ "25133": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "40dbe6754982643ac586c44d617660c2bd03eb74245bd4e6082eaa332f61c092"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "5150ba73d31b8188fcebe2cc00050eb48740eafcbf70e49313a3e61d6df6b312"
+  }
+ ],
+ "25269": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "01c0636f285a9b3256d42bedaf535a3701b82691a96d5cd1f92e3a92202074d7",
+   "rule": {
+    "type": "any_color"
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 3,
+   "sha256": "8cc1c79f5e7eddb8e37c4403182a15b26e6773f6c39b1489392898dc433c979c"
+  },
+  {
+   "slot": 2,
+   "kind": 3,
+   "sha256": "d1d87c56f19f4a473411d2f23971618f3fd26f33c305e3c7e2d8e1de3a47a1ba"
+  }
+ ],
+ "25307": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "0227cd4f199441df44e1d2a1abdf50b07370ffa8571cb97b6125fc2561579ffc",
+   "rule": {
+    "type": "any_color"
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "24c282730794149ee9712de169f3a6cc11fb288f246bc238cfd6f1b1f6eb9bff"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "f0043fcc814e79c33c554543014953cf29032c38a35a2212c1ac5a2216747d97"
+  }
+ ],
+ "25377": [
+  {
+   "slot": 0,
+   "kind": 1,
+   "sha256": "a38de014117380e251d85444094ce4ef249d0befefa30b5f9a6931c001fc1d27",
+   "rule": {
+    "type": "power",
+    "condition": "assist",
+    "amount": 2000,
+    "own": false,
+    "min_level": 3
+   }
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "9760fda81a871db3bd378f1543d36a970c99ade1d0441bd1d8f93b8fd62b23b5"
+  },
+  {
+   "slot": 2,
+   "kind": 2,
+   "sha256": "e7868bc8fdaa368876e8d07f0129715ea564ceb1cf03b74fd42f30c45eb512a4"
+  }
+ ],
+ "25795": [
+  {
+   "slot": 0,
+   "kind": 2,
+   "sha256": "9f512d667b18cb4868413f9a9c741e775b13a25952136d39200e7c2d795ca1d3"
+  },
+  {
+   "slot": 1,
+   "kind": 2,
+   "sha256": "051da66cd74370e0a72831909b1f87874a0dae6fe0d4db9a022908870c20e69b"
+  }
+ ]
+}

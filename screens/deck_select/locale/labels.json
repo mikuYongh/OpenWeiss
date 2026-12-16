@@ -1,0 +1,197 @@
+{
+ "en": {
+  "decks": {
+   "MyGO!!!!!": "MyGO!!!!!",
+   "Aogiri High School": "Aogiri High School",
+   "Kadokawa Sneaker Bunko": "Kadokawa Sneaker Bunko",
+   "Ichika": "Ichika",
+   "Nino": "Nino",
+   "Miku": "Miku",
+   "Yotsuba": "Yotsuba",
+   "Itsuki": "Itsuki",
+   "Ave Mujica": "Ave Mujica",
+   "Touhou Project": "Touhou Project",
+   "Sword Art Online": "Sword Art Online",
+   "SHINY COLORS": "SHINY COLORS"
+  },
+  "title": "Deck Selection",
+  "help": "Choose deck to use in fights",
+  "back": "Back",
+  "filter": "Filter",
+  "filter_heading": "Filter",
+  "groups": [
+   "All",
+   "BanG Dream!",
+   "Aogiri High School",
+   "Kadokawa Sneaker Bunko",
+   "Quintessential Quintuplet Specials",
+   "Touhou Project",
+   "Sword Art Online",
+   "IDOLM@STER Shiny Colors"
+  ],
+  "source_rows": [
+   3792,
+   1053,
+   757,
+   1734,
+   3335,
+   2331
+  ]
+ },
+ "ja": {
+  "decks": {
+   "MyGO!!!!!": "MyGO!!!!!",
+   "Aogiri High School": "あおぎり高校 ",
+   "Kadokawa Sneaker Bunko": "角川スニーカー文庫",
+   "Ichika": "五等分の花嫁 一花",
+   "Nino": "五等分の花嫁 二乃",
+   "Miku": "五等分の花嫁 三玖",
+   "Yotsuba": "五等分の花嫁 四葉",
+   "Itsuki": "五等分の花嫁 五月",
+   "Ave Mujica": "Ave Mujica",
+   "Touhou Project": "東方Project ",
+   "Sword Art Online": "ソードアート・オンライン",
+   "SHINY COLORS": "シャイニーカラーズ"
+  },
+  "title": "デッキ選択",
+  "help": "ファイトで使用するデッキを選択してください",
+  "back": "戻る",
+  "filter": "フィルタ",
+  "filter_heading": "フィルタ",
+  "groups": [
+   "すべて",
+   "BanG Dream!",
+   "あおぎり高校",
+   "角川スニーカー文庫",
+   "五等分の花嫁",
+   "東方Project",
+   "ソードアート・オンライン",
+   "アイドルマスター シャイニーカラーズ"
+  ],
+  "source_rows": [
+   1630,
+   4230,
+   2260,
+   1548,
+   2299,
+   4392
+  ]
+ },
+ "es": {
+  "decks": {
+   "MyGO!!!!!": "MyGO!!!!!",
+   "Aogiri High School": "Aogiri High School",
+   "Kadokawa Sneaker Bunko": "Kadokawa Sneaker Bunko",
+   "Ichika": "Ichika",
+   "Nino": "Nino",
+   "Miku": "Miku",
+   "Yotsuba": "Yotsuba",
+   "Itsuki": "Itsuki",
+   "Ave Mujica": "Ave Mujica",
+   "Touhou Project": "Touhou Project",
+   "Sword Art Online": "Sword Art Online",
+   "SHINY COLORS": "SHINY COLORS"
+  },
+  "title": "Selección de mazos",
+  "help": "Elige el mazo que usarás en peleas",
+  "back": "Regresar",
+  "filter": "Filtro",
+  "filter_heading": "Filtrar",
+  "groups": [
+   "Todas",
+   "BanG Dream!",
+   "Aogiri High School",
+   "Kadokawa Sneaker Bunko",
+   "Quintessential Quintuplet Specials",
+   "Touhou Project",
+   "Sword Art Online",
+   "IDOLM@STER Shiny Colors"
+  ],
+  "source_rows": [
+   443,
+   774,
+   68,
+   3228,
+   2406,
+   155
+  ]
+ },
+ "ko": {
+  "decks": {
+   "MyGO!!!!!": "MyGO!!!!!",
+   "Aogiri High School": "아오기리 고교",
+   "Kadokawa Sneaker Bunko": "카도카와 스니커 문고",
+   "Ichika": "이치카",
+   "Nino": "니노",
+   "Miku": "미쿠",
+   "Yotsuba": "요츠바",
+   "Itsuki": "이츠키",
+   "Ave Mujica": "Ave Mujica",
+   "Touhou Project": "동방Project",
+   "Sword Art Online": "소드 아트 온라인",
+   "SHINY COLORS": "샤이니 컬러즈"
+  },
+  "title": "덱 선택",
+  "help": "파이트에서 사용할 덱을 선택해 주세요",
+  "back": "뒤로",
+  "filter": "필터",
+  "filter_heading": "필터",
+  "groups": [
+   "모두",
+   "BanG Dream!",
+   "아오기리 고교",
+   "카도카와 스니커 문고",
+   "5등분의 신부",
+   "동방Project",
+   "소드 아트 온라인",
+   "아이돌 마스터 샤이니 컬러즈"
+  ],
+  "source_rows": [
+   33,
+   98,
+   4117,
+   2447,
+   1288,
+   308
+  ]
+ },
+ "zh-CN": {
+  "decks": {
+   "MyGO!!!!!": "MyGO!!!!!",
+   "Aogiri High School": "青桐高校",
+   "Kadokawa Sneaker Bunko": "角川Sneaker文库",
+   "Ichika": "一花",
+   "Nino": "二乃",
+   "Miku": "三玖",
+   "Yotsuba": "四叶",
+   "Itsuki": "五月",
+   "Ave Mujica": "Ave Mujica",
+   "Touhou Project": "东方Project",
+   "Sword Art Online": "刀剑神域",
+   "SHINY COLORS": "闪耀色彩"
+  },
+  "title": "选择卡组",
+  "help": "请选择对战中使用的卡组",
+  "back": "返回",
+  "filter": "筛选",
+  "filter_heading": "筛选",
+  "groups": [
+   "所有",
+   "BanG Dream!",
+   "青桐高校",
+   "角川Sneaker文库",
+   "五等分的新娘",
+   "东方Project",
+   "刀剑神域",
+   "偶像大师 闪耀色彩"
+  ],
+  "source_rows": [
+   3752,
+   2976,
+   1615,
+   1949,
+   150,
+   2186
+  ]
+ }
+}

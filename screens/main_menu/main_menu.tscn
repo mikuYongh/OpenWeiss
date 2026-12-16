@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://screens/main_menu/MainMenu.cs" id="1"]
+[ext_resource type="PackedScene" path="res://ui_runtime/gtsf_scene.tscn" id="2"]
+
+[ext_resource type="PackedScene" path="res://screens/language/menu_atmosphere.tscn" id="3"]
+
+[node name="MainMenu" type="Node2D"]
+script = ExtResource("1")
+
+[node name="BackgroundBase" parent="." instance=ExtResource("2")]
+
+[node name="MenuEffect93" parent="." instance=ExtResource("3")]
+
+[node name="Background" parent="." instance=ExtResource("2")]
+
+[node name="Banners" type="Node2D" parent="."]
+
+[node name="Selection" parent="." instance=ExtResource("2")]
+
+[node name="Captions" type="Node2D" parent="."]

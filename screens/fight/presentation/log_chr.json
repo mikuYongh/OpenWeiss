@@ -1,0 +1,1253 @@
+{
+ "source": {
+  "index_row": 1502,
+  "key": "91d195ff53016b45",
+  "family": "91d195ff",
+  "part": 13,
+  "stored_offset": 132402624,
+  "stored_bytes": 4572,
+  "decoded_bytes": 4572,
+  "sha256_decoded": "b898c673e70f34ba297b9bd129a66b0eb8b8346e66456da0b6f39f0c0fe1fd01"
+ },
+ "atlases": [
+  {
+   "stem": "log_chr_8888",
+   "xywh": [
+    [
+     1,
+     865,
+     247,
+     62
+    ],
+    [
+     896,
+     428,
+     246,
+     62
+    ],
+    [
+     1144,
+     428,
+     246,
+     62
+    ],
+    [
+     1111,
+     556,
+     212,
+     62
+    ],
+    [
+     1360,
+     492,
+     224,
+     62
+    ],
+    [
+     1537,
+     556,
+     207,
+     62
+    ],
+    [
+     1803,
+     492,
+     214,
+     62
+    ],
+    [
+     1325,
+     556,
+     210,
+     62
+    ],
+    [
+     1586,
+     492,
+     215,
+     62
+    ],
+    [
+     779,
+     217,
+     190,
+     62
+    ],
+    [
+     971,
+     217,
+     171,
+     62
+    ],
+    [
+     377,
+     217,
+     206,
+     62
+    ],
+    [
+     1746,
+     556,
+     207,
+     62
+    ],
+    [
+     1392,
+     428,
+     243,
+     62
+    ],
+    [
+     896,
+     492,
+     234,
+     62
+    ],
+    [
+     896,
+     556,
+     213,
+     62
+    ],
+    [
+     1132,
+     492,
+     226,
+     62
+    ],
+    [
+     1637,
+     428,
+     243,
+     62
+    ],
+    [
+     585,
+     217,
+     192,
+     62
+    ],
+    [
+     1,
+     1,
+     188,
+     214
+    ],
+    [
+     381,
+     1,
+     186,
+     214
+    ],
+    [
+     569,
+     1,
+     186,
+     214
+    ],
+    [
+     757,
+     1,
+     186,
+     214
+    ],
+    [
+     720,
+     428,
+     174,
+     214
+    ],
+    [
+     945,
+     1,
+     186,
+     214
+    ],
+    [
+     1697,
+     1,
+     184,
+     214
+    ],
+    [
+     1,
+     217,
+     186,
+     209
+    ],
+    [
+     184,
+     428,
+     178,
+     214
+    ],
+    [
+     189,
+     217,
+     186,
+     206
+    ],
+    [
+     543,
+     428,
+     175,
+     214
+    ],
+    [
+     1133,
+     1,
+     186,
+     214
+    ],
+    [
+     1321,
+     1,
+     186,
+     214
+    ],
+    [
+     1509,
+     1,
+     186,
+     214
+    ],
+    [
+     1883,
+     1,
+     159,
+     214
+    ],
+    [
+     1,
+     428,
+     181,
+     214
+    ],
+    [
+     191,
+     1,
+     188,
+     214
+    ],
+    [
+     364,
+     428,
+     177,
+     214
+    ]
+   ]
+  }
+ ],
+ "nodes": [],
+ "clips": [],
+ "shapes": [
+  {
+   "pair_raw": [
+    123,
+    31
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 0,
+     "local_xywh": [
+      0,
+      0,
+      247,
+      62
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 1,
+     "local_xywh": [
+      1,
+      0,
+      246,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    123,
+    31
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 0,
+     "local_xywh": [
+      0,
+      0,
+      247,
+      62
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 2,
+     "local_xywh": [
+      1,
+      0,
+      246,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    123,
+    31
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 0,
+     "local_xywh": [
+      0,
+      0,
+      247,
+      62
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 3,
+     "local_xywh": [
+      35,
+      0,
+      212,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    123,
+    31
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 0,
+     "local_xywh": [
+      0,
+      0,
+      247,
+      62
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 4,
+     "local_xywh": [
+      23,
+      0,
+      224,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    123,
+    31
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 0,
+     "local_xywh": [
+      0,
+      0,
+      247,
+      62
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 5,
+     "local_xywh": [
+      40,
+      0,
+      207,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    123,
+    31
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 0,
+     "local_xywh": [
+      0,
+      0,
+      247,
+      62
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 6,
+     "local_xywh": [
+      33,
+      0,
+      214,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    123,
+    31
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 0,
+     "local_xywh": [
+      0,
+      0,
+      247,
+      62
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 7,
+     "local_xywh": [
+      37,
+      0,
+      210,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    123,
+    31
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 0,
+     "local_xywh": [
+      0,
+      0,
+      247,
+      62
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 8,
+     "local_xywh": [
+      16,
+      0,
+      215,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    123,
+    31
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 0,
+     "local_xywh": [
+      0,
+      0,
+      247,
+      62
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 9,
+     "local_xywh": [
+      57,
+      0,
+      190,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    123,
+    31
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 0,
+     "local_xywh": [
+      0,
+      0,
+      247,
+      62
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 10,
+     "local_xywh": [
+      42,
+      0,
+      171,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    123,
+    31
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 0,
+     "local_xywh": [
+      0,
+      0,
+      247,
+      62
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 11,
+     "local_xywh": [
+      41,
+      0,
+      206,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    123,
+    31
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 0,
+     "local_xywh": [
+      0,
+      0,
+      247,
+      62
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 12,
+     "local_xywh": [
+      40,
+      0,
+      207,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    123,
+    31
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 0,
+     "local_xywh": [
+      0,
+      0,
+      247,
+      62
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 13,
+     "local_xywh": [
+      4,
+      0,
+      243,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    123,
+    31
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 0,
+     "local_xywh": [
+      0,
+      0,
+      247,
+      62
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 14,
+     "local_xywh": [
+      13,
+      0,
+      234,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    123,
+    31
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 0,
+     "local_xywh": [
+      0,
+      0,
+      247,
+      62
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 15,
+     "local_xywh": [
+      34,
+      0,
+      213,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    123,
+    31
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 0,
+     "local_xywh": [
+      0,
+      0,
+      247,
+      62
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 16,
+     "local_xywh": [
+      21,
+      0,
+      226,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    123,
+    31
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 0,
+     "local_xywh": [
+      0,
+      0,
+      247,
+      62
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 17,
+     "local_xywh": [
+      4,
+      0,
+      243,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    123,
+    31
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 0,
+     "local_xywh": [
+      0,
+      0,
+      247,
+      62
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 18,
+     "local_xywh": [
+      52,
+      0,
+      192,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    94,
+    107
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 19,
+     "local_xywh": [
+      0,
+      0,
+      188,
+      214
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 20,
+     "local_xywh": [
+      2,
+      0,
+      186,
+      214
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    94,
+    107
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 19,
+     "local_xywh": [
+      0,
+      0,
+      188,
+      214
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 19,
+     "local_xywh": [
+      0,
+      0,
+      188,
+      214
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    94,
+    107
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 19,
+     "local_xywh": [
+      0,
+      0,
+      188,
+      214
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 21,
+     "local_xywh": [
+      2,
+      0,
+      186,
+      214
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    94,
+    107
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 19,
+     "local_xywh": [
+      0,
+      0,
+      188,
+      214
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 22,
+     "local_xywh": [
+      2,
+      0,
+      186,
+      214
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    94,
+    107
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 19,
+     "local_xywh": [
+      0,
+      0,
+      188,
+      214
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 23,
+     "local_xywh": [
+      14,
+      0,
+      174,
+      214
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    94,
+    107
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 19,
+     "local_xywh": [
+      0,
+      0,
+      188,
+      214
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 24,
+     "local_xywh": [
+      2,
+      0,
+      186,
+      214
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    94,
+    107
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 19,
+     "local_xywh": [
+      0,
+      0,
+      188,
+      214
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 25,
+     "local_xywh": [
+      4,
+      0,
+      184,
+      214
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    94,
+    107
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 19,
+     "local_xywh": [
+      0,
+      0,
+      188,
+      214
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 26,
+     "local_xywh": [
+      2,
+      5,
+      186,
+      209
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    94,
+    107
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 19,
+     "local_xywh": [
+      0,
+      0,
+      188,
+      214
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 27,
+     "local_xywh": [
+      10,
+      0,
+      178,
+      214
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    94,
+    107
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 19,
+     "local_xywh": [
+      0,
+      0,
+      188,
+      214
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 28,
+     "local_xywh": [
+      2,
+      8,
+      186,
+      206
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    94,
+    107
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 19,
+     "local_xywh": [
+      0,
+      0,
+      188,
+      214
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 29,
+     "local_xywh": [
+      13,
+      0,
+      175,
+      214
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    94,
+    107
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 19,
+     "local_xywh": [
+      0,
+      0,
+      188,
+      214
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 30,
+     "local_xywh": [
+      2,
+      0,
+      186,
+      214
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    94,
+    107
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 19,
+     "local_xywh": [
+      0,
+      0,
+      188,
+      214
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 31,
+     "local_xywh": [
+      2,
+      0,
+      186,
+      214
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    94,
+    107
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 19,
+     "local_xywh": [
+      0,
+      0,
+      188,
+      214
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 32,
+     "local_xywh": [
+      2,
+      0,
+      186,
+      214
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    94,
+    107
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 19,
+     "local_xywh": [
+      0,
+      0,
+      188,
+      214
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 33,
+     "local_xywh": [
+      29,
+      0,
+      159,
+      214
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    94,
+    107
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 19,
+     "local_xywh": [
+      0,
+      0,
+      188,
+      214
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 34,
+     "local_xywh": [
+      7,
+      0,
+      181,
+      214
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    94,
+    107
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 19,
+     "local_xywh": [
+      0,
+      0,
+      188,
+      214
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 35,
+     "local_xywh": [
+      0,
+      0,
+      188,
+      214
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    94,
+    107
+   ],
+   "primitives": [
+    {
+     "texture_slot": -1,
+     "uv_ref": 19,
+     "local_xywh": [
+      0,
+      0,
+      188,
+      214
+     ]
+    },
+    {
+     "texture_slot": 0,
+     "uv_ref": 36,
+     "local_xywh": [
+      11,
+      0,
+      177,
+      214
+     ]
+    }
+   ]
+  }
+ ]
+}

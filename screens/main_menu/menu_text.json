@@ -1,0 +1,117 @@
+{
+  "en": {
+    "index_row": 1889,
+    "titles": [
+      "Story",
+      "Fight",
+      "Deck",
+      "Shop",
+      "Profile",
+      "Tutorial",
+      "Tips",
+      "Options"
+    ],
+    "descriptions": [
+      "Enjoy a story unique to the game.",
+      "You can fight other players or CPU opponents.",
+      "You cannot select this item",
+      "You cannot select this item",
+      "You cannot select this item",
+      "You can look up the rules and tips regarding Fights.",
+      "You cannot select this item",
+      "You can change game environment settings."
+    ]
+  },
+  "ja": {
+    "index_row": 504,
+    "titles": [
+      "ストーリー",
+      "ファイト",
+      "デッキ",
+      "ショップ",
+      "プロフィール",
+      "チュートリアル",
+      "ティップス",
+      "オプション"
+    ],
+    "descriptions": [
+      "ゲームオリジナルのストーリーを楽しめます",
+      "他のプレイヤーやCPUとファイトできます",
+      "この項目は選択できません",
+      "この項目は選択できません",
+      "この項目は選択できません",
+      "ファイトの遊び方やコツを確認できます",
+      "この項目は選択できません",
+      "ゲームの環境設定を変更できます"
+    ]
+  },
+  "zh-CN": {
+    "index_row": 2895,
+    "titles": [
+      "故事",
+      "对战",
+      "卡组",
+      "商店",
+      "个人资料",
+      "教程",
+      "小贴士",
+      "设置"
+    ],
+    "descriptions": [
+      "可以享受游戏原创的故事剧情",
+      "可以与其他玩家或CPU进行对战",
+      "无法选择此项目",
+      "无法选择此项目",
+      "无法选择此项目",
+      "可以确认对战的玩法和技巧",
+      "无法选择此项目",
+      "可以变更游戏的环境设置"
+    ]
+  },
+  "es": {
+    "index_row": 96,
+    "titles": [
+      "Historia",
+      "Pelea",
+      "Mazo",
+      "Tienda",
+      "Perfil",
+      "Tutorial",
+      "Consejos",
+      "Opciones"
+    ],
+    "descriptions": [
+      "Disfruta de una historia original creada específicamente para el juego.",
+      "Puedes enfrentar a otros jugadores o a la computadora.",
+      "No puedes elegir este artículo.",
+      "No puedes elegir este artículo.",
+      "No puedes elegir este artículo.",
+      "Conoce más sobre las reglas y consejos relacionados a las Peleas.",
+      "No puedes elegir este artículo.",
+      "Cambia las configuraciones del entorno del juego."
+    ]
+  },
+  "ko": {
+    "index_row": 1353,
+    "titles": [
+      "스토리",
+      "파이트",
+      "덱",
+      "상점",
+      "프로필",
+      "튜토리얼",
+      "팁",
+      "옵션"
+    ],
+    "descriptions": [
+      "게임 오리지널 스토리를 즐길 수 있습니다",
+      "다른 플레이어나 CPU와 파이트할 수 있습니다",
+      "이 항목은 선택할 수 없습니다",
+      "이 항목은 선택할 수 없습니다",
+      "이 항목은 선택할 수 없습니다",
+      "파이트를 하는 방법이나 요령을 확인할 수 있습니다",
+      "이 항목은 선택할 수 없습니다",
+      "게임의 환경 설정을 변경할 수 있습니다"
+    ]
+  }
+}

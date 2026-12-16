@@ -1,0 +1,72 @@
+{
+  "4": {
+    "file": "res://audio/bgm/BGM_ADV_FIGHT.wav",
+    "loop_start": 1260303,
+    "loop_end_exclusive": 3074748
+  },
+  "6": {
+    "file": "res://audio/bgm/BGM_ADV_PEACEFUL01.wav",
+    "loop_start": 673806,
+    "loop_end_exclusive": 3279912
+  },
+  "7": {
+    "file": "res://audio/bgm/BGM_ADV_PEACEFUL02.wav",
+    "loop_start": 87642,
+    "loop_end_exclusive": 1498788
+  },
+  "8": {
+    "file": "res://audio/bgm/BGM_ADV_UNREST.wav",
+    "loop_start": 67222,
+    "loop_end_exclusive": 3453312
+  },
+  "20": {
+    "file": "res://audio/fight/BGM_FIGHT_LOSE.wav",
+    "loop_start": 803485,
+    "loop_end_exclusive": 2106124
+  },
+  "23": {
+    "file": "res://audio/fight/BGM_FIGHT_NORMAL01.wav",
+    "loop_start": 687866,
+    "loop_end_exclusive": 4451091
+  },
+  "24": {
+    "file": "res://audio/fight/BGM_FIGHT_NORMAL02.wav",
+    "loop_start": 551038,
+    "loop_end_exclusive": 4314238
+  },
+  "25": {
+    "file": "res://audio/fight/BGM_FIGHT_NORMAL03.wav",
+    "loop_start": 431783,
+    "loop_end_exclusive": 4194983
+  },
+  "29": {
+    "file": "res://audio/fight/BGM_FIGHT_RUU.wav",
+    "loop_start": 1226176,
+    "loop_end_exclusive": 3554552
+  },
+  "31": {
+    "file": "res://audio/fight/BGM_FIGHT_WIN.wav",
+    "loop_start": 394922,
+    "loop_end_exclusive": 1368164
+  },
+  "33": {
+    "file": "res://audio/bgm/BGM_MAP01.wav",
+    "loop_start": 273896,
+    "loop_end_exclusive": 2025915
+  },
+  "35": {
+    "file": "res://audio/BGM_MENU.wav",
+    "loop_start": 265610,
+    "loop_end_exclusive": 3652210
+  },
+  "38": {
+    "file": "res://audio/BGM_TITLE.wav",
+    "loop_start": 0,
+    "loop_end_exclusive": 10483200
+  },
+  "40": {
+    "file": "res://audio/bgm/BGM_VERSUS.wav",
+    "loop_start": 712939,
+    "loop_end_exclusive": 1921743
+  }
+}

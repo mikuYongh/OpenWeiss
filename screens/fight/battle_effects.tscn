@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://screens/fight/BattleEffects.cs" id="1"]
+[ext_resource type="PackedScene" path="res://ui_runtime/gtsf_scene.tscn" id="2"]
+
+[node name="BattleEffects" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Phase" parent="." instance=ExtResource("2")]
+visible = false
+z_index = -2
+
+[node name="Event" parent="." instance=ExtResource("2")]
+visible = false
+z_index = -1
+
+[node name="Language" parent="." instance=ExtResource("2")]
+visible = false
+z_index = 1

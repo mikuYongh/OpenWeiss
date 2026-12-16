@@ -1,0 +1,15 @@
+<Project Sdk="Godot.NET.Sdk/4.8.0-beta">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <RootNamespace>WsoGodot</RootNamespace>
+    <AssemblyName>WsoGodot</AssemblyName>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="addons\**" />
+    <Compile Remove="tools\**" />
+    <Compile Remove=".godot\**" />
+  </ItemGroup>
+</Project>

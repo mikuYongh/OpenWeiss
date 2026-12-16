@@ -1,0 +1,271 @@
+{
+ "source": {
+  "index_row": 1868,
+  "key": "ed03e78f685751fe",
+  "family": "ed03e78f",
+  "part": 8,
+  "stored_offset": 12065424,
+  "stored_bytes": 832,
+  "decoded_bytes": 832,
+  "sha256_decoded": "2dd210b2fad022b14529d36f0d7bdff87a85aa4b8e16e970ed32b4aabd76341f"
+ },
+ "atlases": [
+  {
+   "stem": "trial_title_lang_es_8888",
+   "xywh": [
+    [
+     1,
+     152,
+     386,
+     131
+    ],
+    [
+     1,
+     1,
+     420,
+     149
+    ]
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "id": 0,
+   "name": "MAID_TRIAL_TITLE_LANG_IN",
+   "clip": null,
+   "parent": null,
+   "first_child": 1,
+   "next_sibling": null,
+   "other_raw": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4096,
+    4096,
+    0,
+    4096,
+    0,
+    1
+   ]
+  },
+  {
+   "id": 1,
+   "name": null,
+   "clip": 0,
+   "parent": 0,
+   "first_child": null,
+   "next_sibling": 2,
+   "other_raw": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4096,
+    4096,
+    0,
+    4096,
+    0,
+    1
+   ]
+  },
+  {
+   "id": 2,
+   "name": null,
+   "clip": 1,
+   "parent": 0,
+   "first_child": null,
+   "next_sibling": null,
+   "other_raw": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4096,
+    4096,
+    0,
+    4096,
+    0,
+    1
+   ]
+  }
+ ],
+ "clips": [
+  {
+   "flags_raw": 256,
+   "end_raw": 15,
+   "keys": [
+    {
+     "frame": 0,
+     "shape_ref_raw": 0,
+     "shape": 0,
+     "local_offset": [
+      0,
+      0
+     ],
+     "scale_raw": [
+      4096,
+      4096
+     ],
+     "other_raw": [
+      0,
+      0,
+      0,
+      56832
+     ]
+    },
+    {
+     "frame": 5,
+     "shape_ref_raw": 0,
+     "shape": 0,
+     "local_offset": [
+      0,
+      0
+     ],
+     "scale_raw": [
+      4096,
+      4096
+     ],
+     "other_raw": [
+      0,
+      0,
+      0,
+      56832
+     ]
+    },
+    {
+     "frame": 15,
+     "shape_ref_raw": 0,
+     "shape": 0,
+     "local_offset": [
+      0,
+      0
+     ],
+     "scale_raw": [
+      4096,
+      4096
+     ],
+     "other_raw": [
+      0,
+      4096,
+      0,
+      56832
+     ]
+    }
+   ]
+  },
+  {
+   "flags_raw": 256,
+   "end_raw": 60,
+   "keys": [
+    {
+     "frame": 0,
+     "shape_ref_raw": 1,
+     "shape": 1,
+     "local_offset": [
+      0,
+      0
+     ],
+     "scale_raw": [
+      4096,
+      4096
+     ],
+     "other_raw": [
+      0,
+      0,
+      0,
+      50176
+     ]
+    },
+    {
+     "frame": 10,
+     "shape_ref_raw": 1,
+     "shape": 1,
+     "local_offset": [
+      0,
+      0
+     ],
+     "scale_raw": [
+      4096,
+      4096
+     ],
+     "other_raw": [
+      0,
+      4096,
+      0,
+      50176
+     ]
+    },
+    {
+     "frame": 60,
+     "shape_ref_raw": 1,
+     "shape": 1,
+     "local_offset": [
+      20,
+      0
+     ],
+     "scale_raw": [
+      4915,
+      4915
+     ],
+     "other_raw": [
+      0,
+      0,
+      0,
+      50176
+     ]
+    }
+   ]
+  }
+ ],
+ "shapes": [
+  {
+   "pair_raw": [
+    1302,
+    670
+   ],
+   "primitives": [
+    {
+     "texture_slot": 0,
+     "uv_ref": 0,
+     "local_xywh": [
+      1109,
+      605,
+      386,
+      131
+     ]
+    }
+   ]
+  },
+  {
+   "pair_raw": [
+    1302,
+    671
+   ],
+   "primitives": [
+    {
+     "texture_slot": 0,
+     "uv_ref": 1,
+     "local_xywh": [
+      1092,
+      597,
+      420,
+      149
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://lbydb7bp0lvd"
+path="res://.godot/imported/font-default.fnt-659d0365661e55631778bd0391f2be94.fontdata"
+
+[deps]
+
+source_file="res://screens/story/original/font/font-default.fnt"
+dest_files=["res://.godot/imported/font-default.fnt-659d0365661e55631778bd0391f2be94.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

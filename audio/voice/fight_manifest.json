@@ -1,0 +1,918 @@
+{
+  "source": "wso-verified-analysis.json / fight_voice.verified_trigger_groups",
+  "index_base": 1,
+  "events": {
+    "battle_start": {
+      "verified": true,
+      "indices": [
+        1,
+        2
+      ],
+      "source": "Match startup",
+      "evidence_vas": [
+        "0x1403259F9",
+        "0x140325A14"
+      ],
+      "detail": "FightPlayerMarkerUI startup state; both branches supply abstract category 0."
+    },
+    "startup_order": {
+      "verified": true,
+      "indices": [
+        2,
+        3
+      ],
+      "source": "Startup order presentation",
+      "evidence_vas": [
+        "0x140326ED4",
+        "0x140326F04",
+        "0x1403271AC"
+      ],
+      "detail": "FightStartupUI. The labeled first/second correspondence is unknown."
+    },
+    "initial_hand": {
+      "verified": true,
+      "indices": [
+        4
+      ],
+      "source": "Initial hand phase",
+      "evidence_vas": [
+        "0x1400FDE47"
+      ],
+      "detail": "FightActPhaseFirstHand path."
+    },
+    "draw": {
+      "verified": true,
+      "indices": [
+        7,
+        8
+      ],
+      "source": "Draw phase",
+      "evidence_vas": [
+        "0x1400F9EE7",
+        "0x1400F9F05",
+        "0x140140224",
+        "0x140140239"
+      ]
+    },
+    "phase_code_1": {
+      "verified": true,
+      "indices": [
+        5,
+        6
+      ],
+      "source": "Phase-change presentation for phase code 1",
+      "evidence_vas": [
+        "0x140324446",
+        "0x140324467",
+        "0x140140258",
+        "0x1401402AF"
+      ],
+      "detail": "FightPhaseChangeUI category 5."
+    },
+    "play": {
+      "verified": true,
+      "indices": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "source": "Character placed on stage",
+      "evidence_vas": [
+        "0x14010E8AE",
+        "0x14010E8CB",
+        "0x140141466",
+        "0x140141546",
+        "0x140141640"
+      ],
+      "detail": "FightAnimActPutStage."
+    },
+    "climax": {
+      "verified": true,
+      "indices": [
+        18,
+        19
+      ],
+      "source": "Play climax",
+      "evidence_vas": [
+        "0x14010D3D1",
+        "0x14010D3EE",
+        "0x140140A47",
+        "0x140140AF6"
+      ]
+    },
+    "cx_combo": {
+      "verified": true,
+      "indices": [
+        20,
+        21,
+        22
+      ],
+      "source": "Climax combo presentation",
+      "evidence_vas": [
+        "0x140321265",
+        "0x140321282",
+        "0x140140BC6",
+        "0x140140C56",
+        "0x140140C60"
+      ],
+      "detail": "FightUICutinClimaxCombo."
+    },
+    "event_play": {
+      "verified": true,
+      "indices": [
+        23,
+        24,
+        25
+      ],
+      "source": "Play event",
+      "evidence_vas": [
+        "0x14010DAAC",
+        "0x14010DAC9",
+        "0x140140D16",
+        "0x140140DC7",
+        "0x140140DD1"
+      ],
+      "detail": "FightAnimActPlayEvent."
+    },
+    "attack": {
+      "verified": true,
+      "indices": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "source": "Attack declaration",
+      "evidence_vas": [
+        "0x1400F56FF",
+        "0x1400F5720",
+        "0x14014187C",
+        "0x1401418AD",
+        "0x1401418EB",
+        "0x140141922"
+      ],
+      "detail": "Three input cases in the selector. Their Direct/Front/Side labels are unknown."
+    },
+    "debuff": {
+      "verified": true,
+      "indices": [
+        38
+      ],
+      "source": "Debuff added",
+      "evidence_vas": [
+        "0x14010803C",
+        "0x14010804A"
+      ],
+      "detail": "FightAnimActAdditionalDebuff."
+    },
+    "trigger": {
+      "verified": true,
+      "indices": [
+        41,
+        42,
+        43
+      ],
+      "source": "Trigger check",
+      "evidence_vas": [
+        "0x14011239C",
+        "0x1401123B9",
+        "0x140140E96",
+        "0x140140F47",
+        "0x140140F51"
+      ],
+      "detail": "FightAnimActPhaseTriggerCheck."
+    },
+    "damage_step": {
+      "verified": true,
+      "indices": [
+        44,
+        45,
+        46
+      ],
+      "source": "Damage-step cut-in",
+      "evidence_vas": [
+        "0x140122722",
+        "0x14012273F",
+        "0x1401404A9",
+        "0x1401404B3",
+        "0x1401404BE"
+      ],
+      "detail": "FightAnimCutinDamageStep."
+    },
+    "level_up": {
+      "verified": true,
+      "indices": [
+        55,
+        56,
+        57,
+        58
+      ],
+      "source": "Level-up presentation",
+      "evidence_vas": [
+        "0x14032383F",
+        "0x14032385C",
+        "0x1401401ED"
+      ],
+      "detail": "FightLevelUpUI category 18."
+    },
+    "damage": {
+      "verified": true,
+      "indices": [
+        52,
+        53,
+        54
+      ],
+      "source": "Damage animation",
+      "evidence_vas": [
+        "0x14010C68E",
+        "0x14010C6B0",
+        "0x14013EEC1",
+        "0x1408BB310"
+      ],
+      "detail": "FightAnimActDamage. The selector clamps its calculated value to 0..2 and looks up one of the three cue indices."
+    },
+    "ability": {
+      "verified": true,
+      "indices": [
+        79,
+        80
+      ],
+      "source": "Ability activation",
+      "evidence_vas": [
+        "0x140105113",
+        "0x140105130",
+        "0x1401060BE",
+        "0x1401060DC",
+        "0x140141B08",
+        "0x140141B12"
+      ],
+      "detail": "Auto ability and startup ability classes share the selector."
+    },
+    "buff": {
+      "verified": true,
+      "indices": [
+        81,
+        82
+      ],
+      "source": "Buff added",
+      "evidence_vas": [
+        "0x14010776C",
+        "0x140107789",
+        "0x1401405B6",
+        "0x1401405C0"
+      ]
+    },
+    "stand": {
+      "verified": true,
+      "indices": [
+        83,
+        84
+      ],
+      "source": "Stand animation",
+      "evidence_vas": [
+        "0x14010FFEC",
+        "0x140110009",
+        "0x140140706",
+        "0x140140710"
+      ]
+    },
+    "rest": {
+      "verified": true,
+      "indices": [
+        85,
+        86
+      ],
+      "source": "Rest animation",
+      "evidence_vas": [
+        "0x14010F852",
+        "0x14010F86F",
+        "0x1401407B6",
+        "0x1401407C0"
+      ]
+    },
+    "reverse": {
+      "verified": true,
+      "indices": [
+        87
+      ],
+      "source": "Reverse animation",
+      "evidence_vas": [
+        "0x14010FCC6",
+        "0x14010FCD4",
+        "0x14013EC1D"
+      ]
+    },
+    "avatar_category_27": {
+      "verified": true,
+      "indices": [
+        98,
+        99,
+        100,
+        101
+      ],
+      "source": "Avatar UI voice category 27",
+      "evidence_vas": [
+        "0x14030D3F4",
+        "0x14030D412",
+        "0x140140F67",
+        "0x140141006",
+        "0x1401410A6",
+        "0x1401410C6"
+      ],
+      "detail": "FightAvatarUI vtable slot 0x140945590. Input event semantics unknown."
+    },
+    "phase_code_7": {
+      "verified": true,
+      "indices": [
+        111,
+        112
+      ],
+      "source": "Phase-change presentation for phase code 7",
+      "evidence_vas": [
+        "0x1403243C5",
+        "0x1403243ED",
+        "0x14032440E",
+        "0x1401410D2",
+        "0x140141186",
+        "0x140141190"
+      ],
+      "detail": "FightPhaseChangeUI category 34."
+    },
+    "power_up": {
+      "verified": true,
+      "indices": [
+        102,
+        103,
+        104
+      ],
+      "source": "Power increase animation",
+      "evidence_vas": [
+        "0x1401099F1",
+        "0x140109A0E",
+        "0x140141CF8",
+        "0x140141D02",
+        "0x140141D90"
+      ]
+    },
+    "power_down": {
+      "verified": true,
+      "indices": [
+        105,
+        106
+      ],
+      "source": "Power decrease animation",
+      "evidence_vas": [
+        "0x140108E82",
+        "0x140108E9F",
+        "0x140141F78",
+        "0x140141F82"
+      ]
+    },
+    "clock": {
+      "verified": true,
+      "indices": [
+        108
+      ],
+      "source": "Clock phase",
+      "evidence_vas": [
+        "0x1400F987D",
+        "0x1400F988B"
+      ],
+      "detail": "FightActClockPhase."
+    },
+    "refresh": {
+      "verified": true,
+      "indices": [
+        109
+      ],
+      "source": "Deck refresh cut-in",
+      "evidence_vas": [
+        "0x1403262FF",
+        "0x14032630D"
+      ],
+      "detail": "FightUICutinRefresh."
+    },
+    "end_phase": {
+      "verified": true,
+      "indices": [
+        110
+      ],
+      "source": "End phase",
+      "evidence_vas": [
+        "0x1400FAB82",
+        "0x1400FAB90"
+      ],
+      "detail": "FightActEndPhase."
+    },
+    "lose": {
+      "verified": true,
+      "indices": [
+        114,
+        115,
+        116
+      ],
+      "source": "Loss result cut-in",
+      "evidence_vas": [
+        "0x140190602",
+        "0x140190647",
+        "0x14019067F",
+        "0x1401906AE",
+        "0x14018EE28",
+        "0x14018EEBD",
+        "0x14018EEDE",
+        "0x140140866",
+        "0x14014087B"
+      ],
+      "detail": "FightResultCutin."
+    },
+    "win": {
+      "verified": true,
+      "indices": [
+        117,
+        118,
+        119
+      ],
+      "source": "Win result cut-in",
+      "evidence_vas": [
+        "0x1401905EE",
+        "0x140190647",
+        "0x140190696",
+        "0x14018EE1F",
+        "0x14018EF7C",
+        "0x14018EF9D",
+        "0x140140919",
+        "0x14014092E"
+      ],
+      "detail": "FightResultCutin."
+    },
+    "result_code_0": {
+      "verified": true,
+      "indices": [
+        120
+      ],
+      "source": "Result cut-in outcome code 0",
+      "evidence_vas": [
+        "0x14018EE17",
+        "0x14018F034",
+        "0x14018F042"
+      ],
+      "detail": "FightResultCutin."
+    },
+    "character_category_1": {
+      "verified": true,
+      "indices": [
+        121,
+        122,
+        123,
+        124,
+        125
+      ],
+      "source": "Character-dependent category 1",
+      "evidence_vas": [
+        "0x14013ECBC",
+        "0x14013ECCF",
+        "0x14013ECE5",
+        "0x14013ECEF",
+        "0x14013ECF9",
+        "0x14013ED03",
+        "0x14013ED0D"
+      ],
+      "detail": "Character ID dispatch. Higher-level presentation label unknown."
+    },
+    "turn_start": {
+      "verified": false,
+      "indices": [],
+      "detail": "Event-specific index mapping not established by the report."
+    },
+    "attack_direct": {
+      "verified": false,
+      "indices": [],
+      "detail": "Event-specific index mapping not established by the report."
+    },
+    "attack_front": {
+      "verified": false,
+      "indices": [],
+      "detail": "Event-specific index mapping not established by the report."
+    },
+    "attack_side": {
+      "verified": false,
+      "indices": [],
+      "detail": "Event-specific index mapping not established by the report."
+    },
+    "counter": {
+      "verified": false,
+      "indices": [],
+      "detail": "Event-specific index mapping not established by the report."
+    },
+    "damage_cancel": {
+      "verified": false,
+      "indices": [],
+      "detail": "Event-specific index mapping not established by the report."
+    },
+    "encore": {
+      "verified": false,
+      "indices": [],
+      "detail": "Event-specific index mapping not established by the report."
+    },
+    "draw_result": {
+      "verified": false,
+      "indices": [],
+      "detail": "Event-specific index mapping not established by the report."
+    }
+  },
+  "characters": {
+    "001": {
+      "1": "res://audio/voice/fight/VO_001_FIGHT_001.wav",
+      "2": "res://audio/voice/fight/VO_001_FIGHT_002.wav",
+      "3": "res://audio/voice/fight/VO_001_FIGHT_003.wav",
+      "4": "res://audio/voice/fight/VO_001_FIGHT_004.wav",
+      "5": "res://audio/voice/fight/VO_001_FIGHT_005.wav",
+      "6": "res://audio/voice/fight/VO_001_FIGHT_006.wav",
+      "7": "res://audio/voice/fight/VO_001_FIGHT_007.wav",
+      "8": "res://audio/voice/fight/VO_001_FIGHT_008.wav",
+      "9": "res://audio/voice/fight/VO_001_FIGHT_009.wav",
+      "10": "res://audio/voice/fight/VO_001_FIGHT_010.wav",
+      "11": "res://audio/voice/fight/VO_001_FIGHT_011.wav",
+      "12": "res://audio/voice/fight/VO_001_FIGHT_012.wav",
+      "13": "res://audio/voice/fight/VO_001_FIGHT_013.wav",
+      "14": "res://audio/voice/fight/VO_001_FIGHT_014.wav",
+      "15": "res://audio/voice/fight/VO_001_FIGHT_015.wav",
+      "16": "res://audio/voice/fight/VO_001_FIGHT_016.wav",
+      "17": "res://audio/voice/fight/VO_001_FIGHT_017.wav",
+      "18": "res://audio/voice/fight/VO_001_FIGHT_018.wav",
+      "19": "res://audio/voice/fight/VO_001_FIGHT_019.wav",
+      "20": "res://audio/voice/fight/VO_001_FIGHT_020.wav",
+      "21": "res://audio/voice/fight/VO_001_FIGHT_021.wav",
+      "22": "res://audio/voice/fight/VO_001_FIGHT_022.wav",
+      "23": "res://audio/voice/fight/VO_001_FIGHT_023.wav",
+      "24": "res://audio/voice/fight/VO_001_FIGHT_024.wav",
+      "25": "res://audio/voice/fight/VO_001_FIGHT_025.wav",
+      "26": "res://audio/voice/fight/VO_001_FIGHT_026.wav",
+      "27": "res://audio/voice/fight/VO_001_FIGHT_027.wav",
+      "28": "res://audio/voice/fight/VO_001_FIGHT_028.wav",
+      "29": "res://audio/voice/fight/VO_001_FIGHT_029.wav",
+      "30": "res://audio/voice/fight/VO_001_FIGHT_030.wav",
+      "31": "res://audio/voice/fight/VO_001_FIGHT_031.wav",
+      "32": "res://audio/voice/fight/VO_001_FIGHT_032.wav",
+      "33": "res://audio/voice/fight/VO_001_FIGHT_033.wav",
+      "34": "res://audio/voice/fight/VO_001_FIGHT_034.wav",
+      "35": "res://audio/voice/fight/VO_001_FIGHT_035.wav",
+      "36": "res://audio/voice/fight/VO_001_FIGHT_036.wav",
+      "37": "res://audio/voice/fight/VO_001_FIGHT_037.wav",
+      "38": "res://audio/voice/fight/VO_001_FIGHT_038.wav",
+      "39": "res://audio/voice/fight/VO_001_FIGHT_039.wav",
+      "40": "res://audio/voice/fight/VO_001_FIGHT_040.wav",
+      "41": "res://audio/voice/fight/VO_001_FIGHT_041.wav",
+      "42": "res://audio/voice/fight/VO_001_FIGHT_042.wav",
+      "43": "res://audio/voice/fight/VO_001_FIGHT_043.wav",
+      "44": "res://audio/voice/fight/VO_001_FIGHT_044.wav",
+      "45": "res://audio/voice/fight/VO_001_FIGHT_045.wav",
+      "46": "res://audio/voice/fight/VO_001_FIGHT_046.wav",
+      "47": "res://audio/voice/fight/VO_001_FIGHT_047.wav",
+      "48": "res://audio/voice/fight/VO_001_FIGHT_048.wav",
+      "49": "res://audio/voice/fight/VO_001_FIGHT_049.wav",
+      "50": "res://audio/voice/fight/VO_001_FIGHT_050.wav",
+      "51": "res://audio/voice/fight/VO_001_FIGHT_051.wav",
+      "52": "res://audio/voice/fight/VO_001_FIGHT_052.wav",
+      "53": "res://audio/voice/fight/VO_001_FIGHT_053.wav",
+      "54": "res://audio/voice/fight/VO_001_FIGHT_054.wav",
+      "55": "res://audio/voice/fight/VO_001_FIGHT_055.wav",
+      "56": "res://audio/voice/fight/VO_001_FIGHT_056.wav",
+      "57": "res://audio/voice/fight/VO_001_FIGHT_057.wav",
+      "58": "res://audio/voice/fight/VO_001_FIGHT_058.wav",
+      "59": "res://audio/voice/fight/VO_001_FIGHT_059.wav",
+      "60": "res://audio/voice/fight/VO_001_FIGHT_060.wav",
+      "61": "res://audio/voice/fight/VO_001_FIGHT_061.wav",
+      "62": "res://audio/voice/fight/VO_001_FIGHT_062.wav",
+      "63": "res://audio/voice/fight/VO_001_FIGHT_063.wav",
+      "64": "res://audio/voice/fight/VO_001_FIGHT_064.wav",
+      "65": "res://audio/voice/fight/VO_001_FIGHT_065.wav",
+      "66": "res://audio/voice/fight/VO_001_FIGHT_066.wav",
+      "67": "res://audio/voice/fight/VO_001_FIGHT_067.wav",
+      "68": "res://audio/voice/fight/VO_001_FIGHT_068.wav",
+      "69": "res://audio/voice/fight/VO_001_FIGHT_069.wav",
+      "70": "res://audio/voice/fight/VO_001_FIGHT_070.wav",
+      "71": "res://audio/voice/fight/VO_001_FIGHT_071.wav",
+      "72": "res://audio/voice/fight/VO_001_FIGHT_072.wav",
+      "73": "res://audio/voice/fight/VO_001_FIGHT_073.wav",
+      "74": "res://audio/voice/fight/VO_001_FIGHT_074.wav",
+      "75": "res://audio/voice/fight/VO_001_FIGHT_075.wav",
+      "76": "res://audio/voice/fight/VO_001_FIGHT_076.wav",
+      "77": "res://audio/voice/fight/VO_001_FIGHT_077.wav",
+      "78": "res://audio/voice/fight/VO_001_FIGHT_078.wav",
+      "79": "res://audio/voice/fight/VO_001_FIGHT_079.wav",
+      "80": "res://audio/voice/fight/VO_001_FIGHT_080.wav",
+      "81": "res://audio/voice/fight/VO_001_FIGHT_081.wav",
+      "82": "res://audio/voice/fight/VO_001_FIGHT_082.wav",
+      "83": "res://audio/voice/fight/VO_001_FIGHT_083.wav",
+      "84": "res://audio/voice/fight/VO_001_FIGHT_084.wav",
+      "85": "res://audio/voice/fight/VO_001_FIGHT_085.wav",
+      "86": "res://audio/voice/fight/VO_001_FIGHT_086.wav",
+      "87": "res://audio/voice/fight/VO_001_FIGHT_087.wav",
+      "88": "res://audio/voice/fight/VO_001_FIGHT_088.wav",
+      "89": "res://audio/voice/fight/VO_001_FIGHT_089.wav",
+      "90": "res://audio/voice/fight/VO_001_FIGHT_090.wav",
+      "91": "res://audio/voice/fight/VO_001_FIGHT_091.wav",
+      "92": "res://audio/voice/fight/VO_001_FIGHT_092.wav",
+      "93": "res://audio/voice/fight/VO_001_FIGHT_093.wav",
+      "94": "res://audio/voice/fight/VO_001_FIGHT_094.wav",
+      "95": "res://audio/voice/fight/VO_001_FIGHT_095.wav",
+      "96": "res://audio/voice/fight/VO_001_FIGHT_096.wav",
+      "97": "res://audio/voice/fight/VO_001_FIGHT_097.wav",
+      "98": "res://audio/voice/fight/VO_001_FIGHT_098.wav",
+      "99": "res://audio/voice/fight/VO_001_FIGHT_099.wav",
+      "100": "res://audio/voice/fight/VO_001_FIGHT_100.wav",
+      "101": "res://audio/voice/fight/VO_001_FIGHT_101.wav",
+      "102": "res://audio/voice/fight/VO_001_FIGHT_102.wav",
+      "103": "res://audio/voice/fight/VO_001_FIGHT_103.wav",
+      "104": "res://audio/voice/fight/VO_001_FIGHT_104.wav",
+      "105": "res://audio/voice/fight/VO_001_FIGHT_105.wav",
+      "106": "res://audio/voice/fight/VO_001_FIGHT_106.wav",
+      "107": "res://audio/voice/fight/VO_001_FIGHT_107.wav",
+      "108": "res://audio/voice/fight/VO_001_FIGHT_108.wav",
+      "109": "res://audio/voice/fight/VO_001_FIGHT_109.wav",
+      "110": "res://audio/voice/fight/VO_001_FIGHT_110.wav",
+      "111": "res://audio/voice/fight/VO_001_FIGHT_111.wav",
+      "112": "res://audio/voice/fight/VO_001_FIGHT_112.wav",
+      "113": "res://audio/voice/fight/VO_001_FIGHT_113.wav",
+      "114": "res://audio/voice/fight/VO_001_FIGHT_114.wav",
+      "115": "res://audio/voice/fight/VO_001_FIGHT_115.wav",
+      "116": "res://audio/voice/fight/VO_001_FIGHT_116.wav",
+      "117": "res://audio/voice/fight/VO_001_FIGHT_117.wav",
+      "118": "res://audio/voice/fight/VO_001_FIGHT_118.wav",
+      "119": "res://audio/voice/fight/VO_001_FIGHT_119.wav",
+      "120": "res://audio/voice/fight/VO_001_FIGHT_120.wav",
+      "121": "res://audio/voice/fight/VO_001_FIGHT_121.wav",
+      "122": "res://audio/voice/fight/VO_001_FIGHT_122.wav",
+      "123": "res://audio/voice/fight/VO_001_FIGHT_123.wav",
+      "124": "res://audio/voice/fight/VO_001_FIGHT_124.wav",
+      "125": "res://audio/voice/fight/VO_001_FIGHT_125.wav"
+    },
+    "002": {
+      "1": "res://audio/voice/fight/VO_002_FIGHT_001.wav",
+      "2": "res://audio/voice/fight/VO_002_FIGHT_002.wav",
+      "3": "res://audio/voice/fight/VO_002_FIGHT_003.wav",
+      "4": "res://audio/voice/fight/VO_002_FIGHT_004.wav",
+      "5": "res://audio/voice/fight/VO_002_FIGHT_005.wav",
+      "6": "res://audio/voice/fight/VO_002_FIGHT_006.wav",
+      "7": "res://audio/voice/fight/VO_002_FIGHT_007.wav",
+      "8": "res://audio/voice/fight/VO_002_FIGHT_008.wav",
+      "9": "res://audio/voice/fight/VO_002_FIGHT_009.wav",
+      "10": "res://audio/voice/fight/VO_002_FIGHT_010.wav",
+      "11": "res://audio/voice/fight/VO_002_FIGHT_011.wav",
+      "12": "res://audio/voice/fight/VO_002_FIGHT_012.wav",
+      "13": "res://audio/voice/fight/VO_002_FIGHT_013.wav",
+      "14": "res://audio/voice/fight/VO_002_FIGHT_014.wav",
+      "15": "res://audio/voice/fight/VO_002_FIGHT_015.wav",
+      "16": "res://audio/voice/fight/VO_002_FIGHT_016.wav",
+      "17": "res://audio/voice/fight/VO_002_FIGHT_017.wav",
+      "18": "res://audio/voice/fight/VO_002_FIGHT_018.wav",
+      "19": "res://audio/voice/fight/VO_002_FIGHT_019.wav",
+      "20": "res://audio/voice/fight/VO_002_FIGHT_020.wav",
+      "21": "res://audio/voice/fight/VO_002_FIGHT_021.wav",
+      "22": "res://audio/voice/fight/VO_002_FIGHT_022.wav",
+      "23": "res://audio/voice/fight/VO_002_FIGHT_023.wav",
+      "24": "res://audio/voice/fight/VO_002_FIGHT_024.wav",
+      "25": "res://audio/voice/fight/VO_002_FIGHT_025.wav",
+      "26": "res://audio/voice/fight/VO_002_FIGHT_026.wav",
+      "27": "res://audio/voice/fight/VO_002_FIGHT_027.wav",
+      "28": "res://audio/voice/fight/VO_002_FIGHT_028.wav",
+      "29": "res://audio/voice/fight/VO_002_FIGHT_029.wav",
+      "30": "res://audio/voice/fight/VO_002_FIGHT_030.wav",
+      "31": "res://audio/voice/fight/VO_002_FIGHT_031.wav",
+      "32": "res://audio/voice/fight/VO_002_FIGHT_032.wav",
+      "33": "res://audio/voice/fight/VO_002_FIGHT_033.wav",
+      "34": "res://audio/voice/fight/VO_002_FIGHT_034.wav",
+      "35": "res://audio/voice/fight/VO_002_FIGHT_035.wav",
+      "36": "res://audio/voice/fight/VO_002_FIGHT_036.wav",
+      "37": "res://audio/voice/fight/VO_002_FIGHT_037.wav",
+      "38": "res://audio/voice/fight/VO_002_FIGHT_038.wav",
+      "39": "res://audio/voice/fight/VO_002_FIGHT_039.wav",
+      "40": "res://audio/voice/fight/VO_002_FIGHT_040.wav",
+      "41": "res://audio/voice/fight/VO_002_FIGHT_041.wav",
+      "42": "res://audio/voice/fight/VO_002_FIGHT_042.wav",
+      "43": "res://audio/voice/fight/VO_002_FIGHT_043.wav",
+      "44": "res://audio/voice/fight/VO_002_FIGHT_044.wav",
+      "45": "res://audio/voice/fight/VO_002_FIGHT_045.wav",
+      "46": "res://audio/voice/fight/VO_002_FIGHT_046.wav",
+      "47": "res://audio/voice/fight/VO_002_FIGHT_047.wav",
+      "48": "res://audio/voice/fight/VO_002_FIGHT_048.wav",
+      "49": "res://audio/voice/fight/VO_002_FIGHT_049.wav",
+      "50": "res://audio/voice/fight/VO_002_FIGHT_050.wav",
+      "51": "res://audio/voice/fight/VO_002_FIGHT_051.wav",
+      "52": "res://audio/voice/fight/VO_002_FIGHT_052.wav",
+      "53": "res://audio/voice/fight/VO_002_FIGHT_053.wav",
+      "54": "res://audio/voice/fight/VO_002_FIGHT_054.wav",
+      "55": "res://audio/voice/fight/VO_002_FIGHT_055.wav",
+      "56": "res://audio/voice/fight/VO_002_FIGHT_056.wav",
+      "57": "res://audio/voice/fight/VO_002_FIGHT_057.wav",
+      "58": "res://audio/voice/fight/VO_002_FIGHT_058.wav",
+      "59": "res://audio/voice/fight/VO_002_FIGHT_059.wav",
+      "60": "res://audio/voice/fight/VO_002_FIGHT_060.wav",
+      "61": "res://audio/voice/fight/VO_002_FIGHT_061.wav",
+      "62": "res://audio/voice/fight/VO_002_FIGHT_062.wav",
+      "63": "res://audio/voice/fight/VO_002_FIGHT_063.wav",
+      "64": "res://audio/voice/fight/VO_002_FIGHT_064.wav",
+      "65": "res://audio/voice/fight/VO_002_FIGHT_065.wav",
+      "66": "res://audio/voice/fight/VO_002_FIGHT_066.wav",
+      "67": "res://audio/voice/fight/VO_002_FIGHT_067.wav",
+      "68": "res://audio/voice/fight/VO_002_FIGHT_068.wav",
+      "69": "res://audio/voice/fight/VO_002_FIGHT_069.wav",
+      "70": "res://audio/voice/fight/VO_002_FIGHT_070.wav",
+      "71": "res://audio/voice/fight/VO_002_FIGHT_071.wav",
+      "72": "res://audio/voice/fight/VO_002_FIGHT_072.wav",
+      "73": "res://audio/voice/fight/VO_002_FIGHT_073.wav",
+      "74": "res://audio/voice/fight/VO_002_FIGHT_074.wav",
+      "75": "res://audio/voice/fight/VO_002_FIGHT_075.wav",
+      "76": "res://audio/voice/fight/VO_002_FIGHT_076.wav",
+      "77": "res://audio/voice/fight/VO_002_FIGHT_077.wav",
+      "78": "res://audio/voice/fight/VO_002_FIGHT_078.wav",
+      "79": "res://audio/voice/fight/VO_002_FIGHT_079.wav",
+      "80": "res://audio/voice/fight/VO_002_FIGHT_080.wav",
+      "81": "res://audio/voice/fight/VO_002_FIGHT_081.wav",
+      "82": "res://audio/voice/fight/VO_002_FIGHT_082.wav",
+      "83": "res://audio/voice/fight/VO_002_FIGHT_083.wav",
+      "84": "res://audio/voice/fight/VO_002_FIGHT_084.wav",
+      "85": "res://audio/voice/fight/VO_002_FIGHT_085.wav",
+      "86": "res://audio/voice/fight/VO_002_FIGHT_086.wav",
+      "87": "res://audio/voice/fight/VO_002_FIGHT_087.wav",
+      "88": "res://audio/voice/fight/VO_002_FIGHT_088.wav",
+      "89": "res://audio/voice/fight/VO_002_FIGHT_089.wav",
+      "90": "res://audio/voice/fight/VO_002_FIGHT_090.wav",
+      "91": "res://audio/voice/fight/VO_002_FIGHT_091.wav",
+      "92": "res://audio/voice/fight/VO_002_FIGHT_092.wav",
+      "93": "res://audio/voice/fight/VO_002_FIGHT_093.wav",
+      "94": "res://audio/voice/fight/VO_002_FIGHT_094.wav",
+      "95": "res://audio/voice/fight/VO_002_FIGHT_095.wav",
+      "96": "res://audio/voice/fight/VO_002_FIGHT_096.wav",
+      "97": "res://audio/voice/fight/VO_002_FIGHT_097.wav",
+      "98": "res://audio/voice/fight/VO_002_FIGHT_098.wav",
+      "99": "res://audio/voice/fight/VO_002_FIGHT_099.wav",
+      "100": "res://audio/voice/fight/VO_002_FIGHT_100.wav",
+      "101": "res://audio/voice/fight/VO_002_FIGHT_101.wav",
+      "102": "res://audio/voice/fight/VO_002_FIGHT_102.wav",
+      "103": "res://audio/voice/fight/VO_002_FIGHT_103.wav",
+      "104": "res://audio/voice/fight/VO_002_FIGHT_104.wav",
+      "105": "res://audio/voice/fight/VO_002_FIGHT_105.wav",
+      "106": "res://audio/voice/fight/VO_002_FIGHT_106.wav",
+      "107": "res://audio/voice/fight/VO_002_FIGHT_107.wav",
+      "108": "res://audio/voice/fight/VO_002_FIGHT_108.wav",
+      "109": "res://audio/voice/fight/VO_002_FIGHT_109.wav",
+      "110": "res://audio/voice/fight/VO_002_FIGHT_110.wav",
+      "111": "res://audio/voice/fight/VO_002_FIGHT_111.wav",
+      "112": "res://audio/voice/fight/VO_002_FIGHT_112.wav",
+      "113": "res://audio/voice/fight/VO_002_FIGHT_113.wav",
+      "114": "res://audio/voice/fight/VO_002_FIGHT_114.wav",
+      "115": "res://audio/voice/fight/VO_002_FIGHT_115.wav",
+      "116": "res://audio/voice/fight/VO_002_FIGHT_116.wav",
+      "117": "res://audio/voice/fight/VO_002_FIGHT_117.wav",
+      "118": "res://audio/voice/fight/VO_002_FIGHT_118.wav",
+      "119": "res://audio/voice/fight/VO_002_FIGHT_119.wav",
+      "120": "res://audio/voice/fight/VO_002_FIGHT_120.wav",
+      "121": "res://audio/voice/fight/VO_002_FIGHT_121.wav",
+      "122": "res://audio/voice/fight/VO_002_FIGHT_122.wav",
+      "123": "res://audio/voice/fight/VO_002_FIGHT_123.wav",
+      "124": "res://audio/voice/fight/VO_002_FIGHT_124.wav",
+      "125": "res://audio/voice/fight/VO_002_FIGHT_125.wav"
+    },
+    "101": {
+      "1": "res://audio/voice/fight/VO_101_FIGHT_001.wav",
+      "2": "res://audio/voice/fight/VO_101_FIGHT_002.wav",
+      "3": "res://audio/voice/fight/VO_101_FIGHT_003.wav",
+      "4": "res://audio/voice/fight/VO_101_FIGHT_004.wav",
+      "5": "res://audio/voice/fight/VO_101_FIGHT_005.wav",
+      "6": "res://audio/voice/fight/VO_101_FIGHT_006.wav",
+      "7": "res://audio/voice/fight/VO_101_FIGHT_007.wav",
+      "8": "res://audio/voice/fight/VO_101_FIGHT_008.wav",
+      "9": "res://audio/voice/fight/VO_101_FIGHT_009.wav",
+      "10": "res://audio/voice/fight/VO_101_FIGHT_010.wav",
+      "11": "res://audio/voice/fight/VO_101_FIGHT_011.wav",
+      "12": "res://audio/voice/fight/VO_101_FIGHT_012.wav",
+      "13": "res://audio/voice/fight/VO_101_FIGHT_013.wav",
+      "14": "res://audio/voice/fight/VO_101_FIGHT_014.wav",
+      "15": "res://audio/voice/fight/VO_101_FIGHT_015.wav",
+      "16": "res://audio/voice/fight/VO_101_FIGHT_016.wav",
+      "17": "res://audio/voice/fight/VO_101_FIGHT_017.wav",
+      "18": "res://audio/voice/fight/VO_101_FIGHT_018.wav",
+      "19": "res://audio/voice/fight/VO_101_FIGHT_019.wav",
+      "20": "res://audio/voice/fight/VO_101_FIGHT_020.wav",
+      "21": "res://audio/voice/fight/VO_101_FIGHT_021.wav",
+      "22": "res://audio/voice/fight/VO_101_FIGHT_022.wav",
+      "23": "res://audio/voice/fight/VO_101_FIGHT_023.wav",
+      "24": "res://audio/voice/fight/VO_101_FIGHT_024.wav",
+      "25": "res://audio/voice/fight/VO_101_FIGHT_025.wav",
+      "26": "res://audio/voice/fight/VO_101_FIGHT_026.wav",
+      "27": "res://audio/voice/fight/VO_101_FIGHT_027.wav",
+      "28": "res://audio/voice/fight/VO_101_FIGHT_028.wav",
+      "29": "res://audio/voice/fight/VO_101_FIGHT_029.wav",
+      "30": "res://audio/voice/fight/VO_101_FIGHT_030.wav",
+      "31": "res://audio/voice/fight/VO_101_FIGHT_031.wav",
+      "32": "res://audio/voice/fight/VO_101_FIGHT_032.wav",
+      "33": "res://audio/voice/fight/VO_101_FIGHT_033.wav",
+      "34": "res://audio/voice/fight/VO_101_FIGHT_034.wav",
+      "35": "res://audio/voice/fight/VO_101_FIGHT_035.wav",
+      "36": "res://audio/voice/fight/VO_101_FIGHT_036.wav",
+      "37": "res://audio/voice/fight/VO_101_FIGHT_037.wav",
+      "38": "res://audio/voice/fight/VO_101_FIGHT_038.wav",
+      "39": "res://audio/voice/fight/VO_101_FIGHT_039.wav",
+      "40": "res://audio/voice/fight/VO_101_FIGHT_040.wav",
+      "41": "res://audio/voice/fight/VO_101_FIGHT_041.wav",
+      "42": "res://audio/voice/fight/VO_101_FIGHT_042.wav",
+      "43": "res://audio/voice/fight/VO_101_FIGHT_043.wav",
+      "44": "res://audio/voice/fight/VO_101_FIGHT_044.wav",
+      "45": "res://audio/voice/fight/VO_101_FIGHT_045.wav",
+      "46": "res://audio/voice/fight/VO_101_FIGHT_046.wav",
+      "47": "res://audio/voice/fight/VO_101_FIGHT_047.wav",
+      "48": "res://audio/voice/fight/VO_101_FIGHT_048.wav",
+      "49": "res://audio/voice/fight/VO_101_FIGHT_049.wav",
+      "50": "res://audio/voice/fight/VO_101_FIGHT_050.wav",
+      "51": "res://audio/voice/fight/VO_101_FIGHT_051.wav",
+      "52": "res://audio/voice/fight/VO_101_FIGHT_052.wav",
+      "53": "res://audio/voice/fight/VO_101_FIGHT_053.wav",
+      "54": "res://audio/voice/fight/VO_101_FIGHT_054.wav",
+      "55": "res://audio/voice/fight/VO_101_FIGHT_055.wav",
+      "56": "res://audio/voice/fight/VO_101_FIGHT_056.wav",
+      "57": "res://audio/voice/fight/VO_101_FIGHT_057.wav",
+      "58": "res://audio/voice/fight/VO_101_FIGHT_058.wav",
+      "59": "res://audio/voice/fight/VO_101_FIGHT_059.wav",
+      "60": "res://audio/voice/fight/VO_101_FIGHT_060.wav",
+      "61": "res://audio/voice/fight/VO_101_FIGHT_061.wav",
+      "62": "res://audio/voice/fight/VO_101_FIGHT_062.wav",
+      "63": "res://audio/voice/fight/VO_101_FIGHT_063.wav",
+      "64": "res://audio/voice/fight/VO_101_FIGHT_064.wav",
+      "65": "res://audio/voice/fight/VO_101_FIGHT_065.wav",
+      "66": "res://audio/voice/fight/VO_101_FIGHT_066.wav",
+      "67": "res://audio/voice/fight/VO_101_FIGHT_067.wav",
+      "68": "res://audio/voice/fight/VO_101_FIGHT_068.wav",
+      "69": "res://audio/voice/fight/VO_101_FIGHT_069.wav",
+      "70": "res://audio/voice/fight/VO_101_FIGHT_070.wav",
+      "71": "res://audio/voice/fight/VO_101_FIGHT_071.wav",
+      "72": "res://audio/voice/fight/VO_101_FIGHT_072.wav",
+      "73": "res://audio/voice/fight/VO_101_FIGHT_073.wav",
+      "74": "res://audio/voice/fight/VO_101_FIGHT_074.wav",
+      "75": "res://audio/voice/fight/VO_101_FIGHT_075.wav",
+      "76": "res://audio/voice/fight/VO_101_FIGHT_076.wav",
+      "77": "res://audio/voice/fight/VO_101_FIGHT_077.wav",
+      "78": "res://audio/voice/fight/VO_101_FIGHT_078.wav",
+      "79": "res://audio/voice/fight/VO_101_FIGHT_079.wav",
+      "80": "res://audio/voice/fight/VO_101_FIGHT_080.wav",
+      "81": "res://audio/voice/fight/VO_101_FIGHT_081.wav",
+      "82": "res://audio/voice/fight/VO_101_FIGHT_082.wav",
+      "83": "res://audio/voice/fight/VO_101_FIGHT_083.wav",
+      "84": "res://audio/voice/fight/VO_101_FIGHT_084.wav",
+      "85": "res://audio/voice/fight/VO_101_FIGHT_085.wav",
+      "86": "res://audio/voice/fight/VO_101_FIGHT_086.wav",
+      "87": "res://audio/voice/fight/VO_101_FIGHT_087.wav",
+      "88": "res://audio/voice/fight/VO_101_FIGHT_088.wav",
+      "89": "res://audio/voice/fight/VO_101_FIGHT_089.wav",
+      "90": "res://audio/voice/fight/VO_101_FIGHT_090.wav",
+      "91": "res://audio/voice/fight/VO_101_FIGHT_091.wav",
+      "92": "res://audio/voice/fight/VO_101_FIGHT_092.wav",
+      "93": "res://audio/voice/fight/VO_101_FIGHT_093.wav",
+      "94": "res://audio/voice/fight/VO_101_FIGHT_094.wav",
+      "95": "res://audio/voice/fight/VO_101_FIGHT_095.wav",
+      "96": "res://audio/voice/fight/VO_101_FIGHT_096.wav",
+      "97": "res://audio/voice/fight/VO_101_FIGHT_097.wav",
+      "98": "res://audio/voice/fight/VO_101_FIGHT_098.wav",
+      "99": "res://audio/voice/fight/VO_101_FIGHT_099.wav",
+      "100": "res://audio/voice/fight/VO_101_FIGHT_100.wav",
+      "101": "res://audio/voice/fight/VO_101_FIGHT_101.wav",
+      "102": "res://audio/voice/fight/VO_101_FIGHT_102.wav",
+      "103": "res://audio/voice/fight/VO_101_FIGHT_103.wav",
+      "104": "res://audio/voice/fight/VO_101_FIGHT_104.wav",
+      "105": "res://audio/voice/fight/VO_101_FIGHT_105.wav",
+      "106": "res://audio/voice/fight/VO_101_FIGHT_106.wav",
+      "107": "res://audio/voice/fight/VO_101_FIGHT_107.wav",
+      "108": "res://audio/voice/fight/VO_101_FIGHT_108.wav",
+      "109": "res://audio/voice/fight/VO_101_FIGHT_109.wav",
+      "110": "res://audio/voice/fight/VO_101_FIGHT_110.wav",
+      "111": "res://audio/voice/fight/VO_101_FIGHT_111.wav",
+      "112": "res://audio/voice/fight/VO_101_FIGHT_112.wav",
+      "113": "res://audio/voice/fight/VO_101_FIGHT_113.wav",
+      "114": "res://audio/voice/fight/VO_101_FIGHT_114.wav",
+      "115": "res://audio/voice/fight/VO_101_FIGHT_115.wav",
+      "116": "res://audio/voice/fight/VO_101_FIGHT_116.wav",
+      "117": "res://audio/voice/fight/VO_101_FIGHT_117.wav",
+      "118": "res://audio/voice/fight/VO_101_FIGHT_118.wav",
+      "119": "res://audio/voice/fight/VO_101_FIGHT_119.wav",
+      "120": "res://audio/voice/fight/VO_101_FIGHT_120.wav",
+      "121": "res://audio/voice/fight/VO_101_FIGHT_121.wav",
+      "122": "res://audio/voice/fight/VO_101_FIGHT_122.wav",
+      "123": "res://audio/voice/fight/VO_101_FIGHT_123.wav",
+      "124": "res://audio/voice/fight/VO_101_FIGHT_124.wav",
+      "125": "res://audio/voice/fight/VO_101_FIGHT_125.wav"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[node name="CardPiece" type="Sprite3D"]
+rotation = Vector3(-1.5707963, 0, 0)
+alpha_cut = 1
+texture_filter = 5

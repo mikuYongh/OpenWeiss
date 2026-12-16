@@ -1,0 +1,178 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://screens/language/LanguageScreen.cs" id="script"]
+[ext_resource type="Texture2D" path="res://screens/language/background_half.png" id="background_half"]
+[ext_resource type="Texture2D" path="res://screens/language/options.png" id="options"]
+[ext_resource type="Texture2D" path="res://screens/language/confirm_a.png" id="confirm_a"]
+[ext_resource type="Texture2D" path="res://screens/language/arrow.png" id="arrow"]
+[ext_resource type="Texture2D" path="res://screens/language/spark.png" id="spark"]
+[ext_resource type="Texture2D" path="res://screens/language/heading.png" id="heading"]
+[ext_resource type="Texture2D" path="res://screens/language/en.png" id="en"]
+[ext_resource type="Texture2D" path="res://screens/language/confirm.png" id="confirm"]
+
+[ext_resource type="Texture2D" path="res://screens/language/horizontal_glow.png" id="horizontal_glow"]
+[ext_resource type="Texture2D" path="res://screens/language/vertical_glow.png" id="vertical_glow"]
+
+[ext_resource type="Texture2D" path="res://screens/language/confirm_frame.png" id="confirm_frame"]
+[ext_resource type="PackedScene" path="res://screens/language/menu_atmosphere.tscn" id="atmosphere"]
+
+[node name="Language" type="Node2D"]
+script = ExtResource("script")
+
+[node name="LeftBackground" type="Sprite2D" parent="."]
+position = Vector2(-64,0)
+centered = false
+texture = ExtResource("background_half")
+scale = Vector2(1.00000000,1.05468750)
+
+[node name="RightBackground" type="Sprite2D" parent="."]
+position = Vector2(960,0)
+centered = false
+texture = ExtResource("background_half")
+scale = Vector2(1.00000000,1.05468750)
+flip_h = true
+
+[node name="Atmosphere" parent="." instance=ExtResource("atmosphere")]
+
+[node name="OptionPart0" type="Sprite2D" parent="."]
+position = Vector2(1635,442)
+centered = false
+texture = ExtResource("options")
+region_enabled = true
+region_rect = Rect2(246,870,49,95)
+region_filter_clip_enabled = true
+scale = Vector2(1.00000000,1.00000000)
+
+[node name="OptionPart1" type="Sprite2D" parent="."]
+position = Vector2(965,442)
+centered = false
+texture = ExtResource("options")
+region_enabled = true
+region_rect = Rect2(2036,1,1,95)
+region_filter_clip_enabled = true
+scale = Vector2(670.00000000,1.00000000)
+
+[node name="OptionPart2" type="Sprite2D" parent="."]
+position = Vector2(846,442)
+centered = false
+texture = ExtResource("options")
+region_enabled = true
+region_rect = Rect2(125,870,119,95)
+region_filter_clip_enabled = true
+scale = Vector2(1.00000000,1.00000000)
+
+[node name="OptionPart3" type="Sprite2D" parent="."]
+position = Vector2(286,442)
+centered = false
+texture = ExtResource("options")
+region_enabled = true
+region_rect = Rect2(2041,1,1,95)
+region_filter_clip_enabled = true
+scale = Vector2(560.00000000,1.00000000)
+
+[node name="OptionPart4" type="Sprite2D" parent="."]
+position = Vector2(251,442)
+centered = false
+texture = ExtResource("options")
+region_enabled = true
+region_rect = Rect2(297,870,35,95)
+region_filter_clip_enabled = true
+scale = Vector2(1.00000000,1.00000000)
+
+[node name="LeftArrow" type="Sprite2D" parent="."]
+position = Vector2(1143,469)
+centered = false
+texture = ExtResource("arrow")
+scale = Vector2(0.68571429,0.91176471)
+flip_h = true
+
+[node name="RightArrow" type="Sprite2D" parent="."]
+position = Vector2(1605,469)
+centered = false
+texture = ExtResource("arrow")
+scale = Vector2(0.68571429,0.91176471)
+
+[node name="Heading" type="Sprite2D" parent="."]
+position = Vector2(286,473)
+centered = false
+texture = ExtResource("heading")
+scale = Vector2(0.91554054,0.97058824)
+modulate = Color(0.15,0.16,0.19,1)
+
+[node name="Value" type="Sprite2D" parent="."]
+position = Vector2(1333,473)
+centered = false
+texture = ExtResource("en")
+scale = Vector2(0.96296296,0.97058824)
+
+[node name="ConfirmBase" type="Sprite2D" parent="."]
+position = Vector2(848,801)
+centered = false
+texture = ExtResource("confirm_frame")
+scale = Vector2(0.935, 0.83)
+
+[node name="ConfirmIcon" type="Sprite2D" parent="."]
+position = Vector2(879,816)
+centered = false
+texture = ExtResource("confirm_a")
+scale = Vector2(1.00000000,1.00000000)
+
+[node name="ConfirmText" type="Sprite2D" parent="."]
+position = Vector2(934,821)
+centered = false
+texture = ExtResource("confirm")
+scale = Vector2(0.75206612,0.94117647)
+
+[node name="Focus" type="Node2D" parent="."]
+
+[node name="Top" type="Sprite2D" parent="Focus"]
+position = Vector2(246, 420)
+scale = Vector2(1430, 1)
+centered = false
+texture = ExtResource("horizontal_glow")
+
+[node name="Bottom" type="Sprite2D" parent="Focus"]
+position = Vector2(246, 513)
+scale = Vector2(1430, 1)
+centered = false
+texture = ExtResource("horizontal_glow")
+
+[node name="Left" type="Sprite2D" parent="Focus"]
+position = Vector2(230, 436)
+scale = Vector2(1, 94)
+centered = false
+texture = ExtResource("vertical_glow")
+
+[node name="Right" type="Sprite2D" parent="Focus"]
+position = Vector2(1659, 436)
+scale = Vector2(1, 94)
+centered = false
+texture = ExtResource("vertical_glow")
+
+[node name="Spark0" type="Sprite2D" parent="Focus"]
+position = Vector2(900,420)
+centered = false
+texture = ExtResource("spark")
+scale = Vector2(1.00000000,1.00000000)
+modulate = Color(0.8,0.94,1,1)
+
+[node name="Spark1" type="Sprite2D" parent="Focus"]
+position = Vector2(900,420)
+centered = false
+texture = ExtResource("spark")
+scale = Vector2(1.00000000,1.00000000)
+modulate = Color(0.8,0.94,1,1)
+
+[node name="Spark2" type="Sprite2D" parent="Focus"]
+position = Vector2(900,420)
+centered = false
+texture = ExtResource("spark")
+scale = Vector2(1.00000000,1.00000000)
+modulate = Color(0.8,0.94,1,1)
+
+[node name="Spark3" type="Sprite2D" parent="Focus"]
+position = Vector2(900,420)
+centered = false
+texture = ExtResource("spark")
+scale = Vector2(1.00000000,1.00000000)
+modulate = Color(0.8,0.94,1,1)

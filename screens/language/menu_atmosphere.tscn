@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://screens/language/MenuAtmosphere.cs" id="script"]
+[ext_resource type="Resource" path="res://screens/language/menu_atmosphere_frames.res" id="frames"]
+
+[sub_resource type="Shader" id="composite"]
+code = "shader_type canvas_item;
+render_mode unshaded, blend_add;
+void fragment() {
+    vec3 light = texture(TEXTURE, UV).rgb;
+    vec3 ambient = mix(vec3(18.0, 20.0, 23.0), vec3(6.0), UV.y) / 255.0;
+    COLOR = vec4(ambient + 0.70 * light, 1.0);
+}"
+
+[sub_resource type="ShaderMaterial" id="material"]
+shader = SubResource("composite")
+
+[node name="MenuAtmosphere" type="Sprite2D"]
+material = SubResource("material")
+centered = false
+script = ExtResource("script")
+FrameData = ExtResource("frames")

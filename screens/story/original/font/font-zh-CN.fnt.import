@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://ca8ot5bvdktja"
+path="res://.godot/imported/font-zh-CN.fnt-8e91caeb2ac0f0b1ab6933c80cf2d581.fontdata"
+
+[deps]
+
+source_file="res://screens/story/original/font/font-zh-CN.fnt"
+dest_files=["res://.godot/imported/font-zh-CN.fnt-8e91caeb2ac0f0b1ab6933c80cf2d581.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

@@ -1,0 +1,37 @@
+{
+  "ja": {
+    "prompt": "チュートリアルファイトを始めますか？",
+    "title": "ヴァイスシュヴァルツってどんなゲーム？",
+    "yes": "はい",
+    "no": "いいえ",
+    "source_row": 550
+  },
+  "en": {
+    "prompt": "Are you ready for a tutorial fight?",
+    "title": "What is Weiss Schwarz?",
+    "yes": "Yes",
+    "no": "No",
+    "source_row": 2484
+  },
+  "es": {
+    "prompt": "¿Estás listo para un tutorial de pelea?",
+    "title": "¿Qué es Weiss Schwarz?",
+    "yes": "SÍ",
+    "no": "No",
+    "source_row": 2678
+  },
+  "ko": {
+    "prompt": "튜토리얼 파이트를 시작하시겠습니까?",
+    "title": "바이스 슈발츠라는 게임이란?",
+    "yes": "네",
+    "no": "아니오",
+    "source_row": 1591
+  },
+  "zh-CN": {
+    "prompt": "要开始教学对战吗？",
+    "title": "Weiss Schwarz是什么样的游戏？",
+    "yes": "是",
+    "no": "否",
+    "source_row": 561
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "en": {
+    "row": 1189,
+    "texts": [
+      "Please select a deck",
+      "Fight start",
+      "Matching"
+    ],
+    "widths": [
+      337,
+      179,
+      156
+    ]
+  },
+  "es": {
+    "row": 2682,
+    "texts": [
+      "Por favor selecciona un mazo",
+      "Comenzar pelea",
+      "Conectando jugadores"
+    ],
+    "widths": [
+      515,
+      268,
+      377
+    ]
+  },
+  "ja": {
+    "row": 2138,
+    "texts": [
+      "デッキを選択してください",
+      "ファイト開始",
+      "対戦相手を選択して下さい"
+    ],
+    "widths": [
+      343,
+      155,
+      374
+    ]
+  },
+  "ko": {
+    "row": 3051,
+    "texts": [
+      "덱을 선택해 주세요.",
+      "파이트 시작",
+      "대전 상대를 선택해주세요"
+    ],
+    "widths": [
+      286,
+      170,
+      374
+    ]
+  },
+  "zh-CN": {
+    "row": 1406,
+    "texts": [
+      "请选择卡组",
+      "对战开始",
+      "请选择对战对手"
+    ],
+    "widths": [
+      176,
+      139,
+      248
+    ]
+  }
+}

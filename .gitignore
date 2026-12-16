@@ -1,0 +1,11 @@
+# Godot / .NET import state and machine-local build products
+/.godot/
+/.deja/
+/.vs/
+/bin/
+/obj/
+*.csproj.user
+
+# Machine-local launcher and NuGet overrides
+/NuGet.Config
+/Launch-WSO.ps1

@@ -1,0 +1,43 @@
+[gd_scene format=3]
+[ext_resource type="Script" path="res://screens/deck_select/DeckTile.cs" id="tile_script"]
+[ext_resource type="Texture2D" path="res://screens/deck_select/assets/plate.png" id="plate"]
+[ext_resource type="Texture2D" path="res://screens/deck_select/assets/plate_focused.png" id="plate_focused"]
+[ext_resource type="Texture2D" path="res://screens/deck_select/assets/focus.png" id="focus"]
+[ext_resource type="Texture2D" path="res://screens/deck_select/assets/sleeve.png" id="sleeve"]
+
+[node name="DeckTile" type="Node2D"]
+script = ExtResource("tile_script")
+
+[node name="Plate" type="Sprite2D" parent="."]
+position = Vector2(-9, -3)
+centered = false
+texture = ExtResource("plate")
+
+[node name="FocusedPlate" type="Sprite2D" parent="."]
+position = Vector2(-9, -3)
+centered = false
+texture = ExtResource("plate_focused")
+visible = false
+
+[node name="Focus" type="Sprite2D" parent="."]
+position = Vector2(-33, -33)
+centered = false
+texture = ExtResource("focus")
+visible = false
+
+[node name="Portrait" type="Sprite2D" parent="."]
+position = Vector2(32, 45)
+centered = false
+
+[node name="Landscape" type="Sprite2D" parent="."]
+position = Vector2(135, 60)
+centered = false
+
+[node name="Sleeve" type="Sprite2D" parent="."]
+position = Vector2(252, 45)
+centered = false
+texture = ExtResource("sleeve")
+
+[node name="Name" type="Sprite2D" parent="."]
+position = Vector2(20, 205)
+centered = false
