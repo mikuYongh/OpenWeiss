@@ -203,6 +203,7 @@ public partial class ScreenFlow : Node
             case MainMenu.MainMenu menu:
                 menu.LanguageCode = Language;
                 menu.EntryRequested += entry => CallDeferred(MethodName.OnEntry, entry);
+                menu.BackRequested += () => CallDeferred(MethodName.BackTo, TitlePath, true);
                 menu.SelectionChanged += () => Audio?.PlaySelect();
                 menu.UnavailableRequested += () => Audio?.PlayCancel();
                 break;
@@ -257,11 +258,12 @@ public partial class ScreenFlow : Node
                     fight.PrepareMatch(deckA, deckB, seed, firstSeat, kind, useJanken);
                 string capturedMatchId = _matchId;
                 fight.MatchFinished += w => CallDeferred(MethodName.OnMatchFinished, w, capturedMatchId);
-                fight.BackRequested += () => CallDeferred(MethodName.LeaveFight);
+                fight.BackRequested += () => CallDeferred(MethodName.LeaveFight, capturedMatchId);
                 break;
         }
 
         DismissVs();
+        DismissResultOverlay();
         var previous = Current;
         Current = next;
         if (previous != null && IsInstanceValid(previous))
@@ -463,11 +465,19 @@ public partial class ScreenFlow : Node
         fight.PlayResultAudio(winner, finishedMatch);
     }
 
+    private void DismissResultOverlay()
+    {
+        if (_resultOverlay != null && IsInstanceValid(_resultOverlay))
+        {
+            _resultOverlay.QueueFree();
+            _resultOverlay = null;
+        }
+    }
+
     private void DismissResult(int winner, string finishedMatch)
     {
         if (finishedMatch != _matchId || _resultOverlay == null || !IsInstanceValid(_resultOverlay)) return;
-        _resultOverlay.QueueFree();
-        _resultOverlay = null;
+        DismissResultOverlay();
         if (_heldStory == null || !IsInstanceValid(_heldStory))
         {
             Open(FightMenuPath);
@@ -493,9 +503,11 @@ public partial class ScreenFlow : Node
         _storyAttemptId = "";
     }
 
-    private void LeaveFight()
+    private void LeaveFight(string expectedMatchId = "")
     {
+        if (expectedMatchId.Length > 0 && expectedMatchId != _matchId) return;
         DismissVs();
+        DismissResultOverlay();
         if (_heldStory != null && IsInstanceValid(_heldStory))
             ResumeStory(-1);
         else

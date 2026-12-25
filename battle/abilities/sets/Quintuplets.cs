@@ -1294,7 +1294,10 @@ internal class Quintuplets : AbilitySet
                     if (item == target)
                     {
                         p["hand"].Add(item);
-                        engine.Log("reveal", D(("uid", item)));
+                        if (id != 5852)
+                        {
+                            engine.Log("reveal", D(("uid", item)));
+                        }
                     }
                     else
                     {

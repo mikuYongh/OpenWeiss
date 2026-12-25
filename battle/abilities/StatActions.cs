@@ -12,7 +12,7 @@ internal static class StatActions
         [(5807, 2)] = new("attack_start", "ally", "power", 3000, "four_ichika"),
         [(5809, 0)] = new("on_play", "ally", "soul", 1),
         [(5340, 1)] = new("attack_start", "ally", "power", 1000),
-        [(5347, 0)] = new("climax_start", "quint", "power", 1000),
+        [(5347, 0)] = new("climax_start", "quint", "power", 1500),
         [(5502, 0)] = new("on_play", "self", "power", 1500),
         [(5877, 2)] = new("attack_start", "self", "power", 3000, "marker"),
         [(6144, 0)] = new("attack_start", "self", "power", 500, "other_quints"),

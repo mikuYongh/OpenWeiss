@@ -63,7 +63,8 @@ public partial class CpuPolicy : RefCounted
             // Keep this stream separate from game draws and from either submitted hand.
             uint state = unchecked((uint)battle.rng.Seed * 747796405u + (uint)battle.Revision * 2891336453u + (uint)seat * 277803737u);
             state ^= state >> 16;
-            return candidates.Single(action => action["hand"] == (int)(state % 3));
+            var picked = candidates.FirstOrDefault(action => action["hand"] == (int)(state % 3));
+            return picked.IsNull ? candidates[0] : picked;
         }
 
         Value Card(Value uid) => battle.catalog.DefinitionCore(view["instances"].Get(uid, 0));

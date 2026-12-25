@@ -70,12 +70,17 @@ public partial class Hud
         _doubleStep.Visible = hasStep;
         // A single command can finish an attack in the rules engine. Keep the visible step on
         // the event currently playing until its card, audio and follow-up animation finish.
-        int playingStep = !TutorialMode && _table.Effects.IsBlocking ? _table.Effects.Current.GetValueOrDefault("kind", "").AsString() switch
+        string curKind = _table.Effects.Current.GetValueOrDefault("kind", "").AsString();
+        string curCause = _table.Effects.Current.GetValueOrDefault("cause", "").AsString();
+        bool inAttackPhase = phase is "attack" or "attack_declaration" or "trigger" or "counter" or "damage" or "battle" or "encore" or "attack_phase"
+            || _lastPhase == 7;
+        int playingStep = !TutorialMode && _table.Effects.IsBlocking ? curKind switch
         {
             "attack_decl" => 11,
-            "trigger" or "trigger_reveal" => 12,
+            "trigger" or "trigger_reveal" when curCause != "standby_climax" && inAttackPhase => 12,
             "damage_flip" or "damage_cancel" or "damage_impact" => 14,
-            "battle_clash" or "cx_combo" => 15,
+            "battle_clash" => 15,
+            "cx_combo" when inAttackPhase => 15,
             _ => 0
         } : 0;
         if (playingStep > 0)

@@ -52,6 +52,7 @@ public partial class OptionsScreen : Node2D
     private bool _exitConfirm;
     private bool _inList;
     private bool _dragging;
+    private string _dragChannel = "";
 
     private string Group => Groups[_group];
     private string[] CurrentRows => Rows[_group];
@@ -203,12 +204,25 @@ public partial class OptionsScreen : Node2D
         Piece(new Rect2(p + new Vector2(x - 5, 10), new Vector2(16, 56)), new Rect2(1, 967, 16, 56));
     }
 
-    private void Sound(int value)
+    private void CancelDrag()
     {
-        string channel = CurrentRows[_item];
+        _dragging = false;
+        _dragChannel = "";
+    }
+
+    private void Sound(int value, string explicitChannel = null)
+    {
+        string channel = explicitChannel;
+        if (string.IsNullOrEmpty(channel))
+        {
+            if (CurrentRows.Length == 0 || _item < 0 || _item >= CurrentRows.Length) return;
+            channel = CurrentRows[_item];
+        }
+        if (!IsSlider(channel)) return;
         if (!IsChannel(channel))
         {
-            OptionPreferences.Change(channel, Mathf.RoundToInt(value * Preferences.Limits[channel].AsSingle() / 100f));
+            int clamped = Mathf.Clamp(value, 0, 100);
+            OptionPreferences.Change(channel, Mathf.RoundToInt(clamped * Preferences.Limits[channel].AsSingle() / 100f));
             return;
         }
         value = Mathf.Clamp(value, 0, 100);
@@ -247,6 +261,7 @@ public partial class OptionsScreen : Node2D
 
     private void Enter()
     {
+        CancelDrag();
         if (_modal == Modal.Exit)
         {
             if (_exitConfirm)
@@ -278,6 +293,7 @@ public partial class OptionsScreen : Node2D
 
     private void Return()
     {
+        CancelDrag();
         if (_modal != Modal.None)
         {
             _modal = Modal.None;
@@ -353,7 +369,8 @@ public partial class OptionsScreen : Node2D
             else if (IsSlider(key) && local.X is >= 915 and <= 1345)
             {
                 _dragging = true;
-                Sound(Mathf.RoundToInt((local.X - 934f) * 100f / 393f));
+                _dragChannel = key;
+                Sound(Mathf.RoundToInt((local.X - 934f) * 100f / 393f), key);
             }
             else if (!IsSlider(key) && local.X > 865)
                 Adjust(local.X < 1130 ? -1 : 1);
@@ -370,6 +387,7 @@ public partial class OptionsScreen : Node2D
             Return();
         else if (@event.IsActionPressed("ui_up") || @event.IsActionPressed("ui_down"))
         {
+            CancelDrag();
             int step = @event.IsActionPressed("ui_down") ? 1 : -1;
             if (_modal == Modal.Exit)
                 SetExitFocus(!_exitConfirm);
@@ -392,6 +410,7 @@ public partial class OptionsScreen : Node2D
         }
         else if (@event.IsActionPressed("ui_left") || @event.IsActionPressed("ui_right"))
         {
+            CancelDrag();
             if (_modal == Modal.Exit)
                 SetExitFocus(!_exitConfirm);
             else if (_inList)
@@ -405,7 +424,7 @@ public partial class OptionsScreen : Node2D
             Scroll(wheel.ButtonIndex == MouseButton.WheelUp ? -1 : 1);
         else if (@event is InputEventMouseButton { ButtonIndex: MouseButton.Left } button)
         {
-            _dragging = false;
+            CancelDrag();
             if (button.Pressed)
                 Pointer(((InputEventMouse)MakeInputLocal(button)).Position, true);
         }
@@ -415,7 +434,12 @@ public partial class OptionsScreen : Node2D
             if (_modal == Modal.Exit)
                 Pointer(point, false);
             else if (_dragging)
-                Sound(Mathf.RoundToInt((point.X - ListOrigin.X - 934f) * 100f / 393f));
+            {
+                if (_modal != Modal.None || !_inList || string.IsNullOrEmpty(_dragChannel) || System.Array.IndexOf(CurrentRows, _dragChannel) < 0)
+                    CancelDrag();
+                else
+                    Sound(Mathf.RoundToInt((point.X - ListOrigin.X - 934f) * 100f / 393f), _dragChannel);
+            }
             else
                 return;
         }

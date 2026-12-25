@@ -211,6 +211,7 @@ public partial class ResultScreen : Node2D
         else if (_breakdown && _countupElapsed < CountupDuration)
         {
             _countupElapsed = CountupDuration;
+            _soundPlayer?.Stop();
             _textCanvas.QueueRedraw();
         }
         else

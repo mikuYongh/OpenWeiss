@@ -256,6 +256,12 @@ public partial class StoryScreen : Node2D
             Callable.From(() => EmitSignal(SignalName.TutorialRequested)).CallDeferred();
         else if (_pendingBattle is "duel" or "practice")
         {
+            if (BattleAttemptId.Length == 0)
+            {
+                using var crypto = new Crypto();
+                BattleAttemptId = System.Convert.ToHexStringLower(crypto.GenerateRandomBytes(16));
+                Checkpoint();
+            }
             string kind = _pendingBattle;
             Callable.From(() => EmitSignal(SignalName.BattleRequested, kind)).CallDeferred();
         }

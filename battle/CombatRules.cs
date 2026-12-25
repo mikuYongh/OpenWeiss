@@ -266,6 +266,9 @@ public partial class OfflineBattle
         var side = players[seat];
         if (!side["deck"].IsEmpty() || !side["waiting"].IsEmpty() ||
             side["resolution"].Any(uid => CardCore(uid)["kind"] == "climax")) return false;
+        // A pending or imminent non-lethal level-up releases six clock cards back into waiting and permits another refresh.
+        if (side["level"].Size() < 3 && (side["clock"].Size() >= 7 || side["clock"].Size() + side["resolution"].Size() >= 7))
+            return false;
         FinishMatch(1 - seat);
         return true;
     }

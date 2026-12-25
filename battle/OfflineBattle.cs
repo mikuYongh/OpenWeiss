@@ -1344,11 +1344,12 @@ public partial class OfflineBattle : Node
                     p["hand"].Erase(action["uid"]);
                     Place(actor, action["slot"], action["uid"], "stand", "hand");
                     Enqueue("checkpoint");
-                    Enqueue("main");
                     if (instances[action["uid"]] == 1)
                     {
-                        queue.PushFront(D(("op", "bond")));
+                        Enqueue("bond");
+                        Enqueue("checkpoint");
                     }
+                    Enqueue("main");
 
                     break;
                 }

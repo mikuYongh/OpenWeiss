@@ -8,6 +8,7 @@ namespace WsoGodot.Screens.MainMenu;
 public partial class MainMenu : Node2D
 {
     [Signal] public delegate void EntryRequestedEventHandler(StringName entry);
+    [Signal] public delegate void BackRequestedEventHandler();
     [Signal] public delegate void SelectionChangedEventHandler();
     [Signal] public delegate void UnavailableRequestedEventHandler();
 
@@ -194,6 +195,8 @@ public partial class MainMenu : Node2D
         }
         else if (@event.IsActionPressed("ui_accept"))
             Activate();
+        else if (@event.IsActionPressed("ui_cancel"))
+            EmitSignal(SignalName.BackRequested);
         else if (@event.IsActionPressed("ui_left") || @event.IsActionPressed("ui_right"))
             Select((_selected & 4) + Mathf.PosMod(_selected % 4 + (@event.IsActionPressed("ui_left") ? -1 : 1), 4));
         else if (@event.IsActionPressed("ui_up") || @event.IsActionPressed("ui_down"))

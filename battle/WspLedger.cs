@@ -24,6 +24,7 @@ public partial class WspLedger : RefCounted
 
     public bool HasMatch(string matchId)
     {
+        if (string.IsNullOrEmpty(matchId)) return false;
         using var config = new ConfigFile();
         return config.Load(SavePath) == Error.Ok && config.HasSectionKey("matches", MatchKey(matchId));
     }
@@ -33,6 +34,7 @@ public partial class WspLedger : RefCounted
 
     public GDictionary CommitMatch(string matchId, GDictionary stats, string languageCode = "en", bool awardWsp = true)
     {
+        if (string.IsNullOrEmpty(matchId)) return Failure(Error.InvalidParameter);
         lock (CommitLock)
         {
             using var config = new ConfigFile();
@@ -42,7 +44,9 @@ public partial class WspLedger : RefCounted
             string key = MatchKey(matchId);
             if (config.HasSectionKey("matches", key))
             {
-                var stored = config.GetValue("matches", key).AsGodotDictionary();
+                var raw = config.GetValue("matches", key);
+                if (raw.VariantType != Variant.Type.Dictionary) return Failure(Error.FileCorrupt);
+                var stored = raw.AsGodotDictionary();
                 stored["duplicate"] = true;
                 return stored;
             }

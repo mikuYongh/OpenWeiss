@@ -502,7 +502,7 @@ public partial class BattleEffects : Node2D
     {
         if (Suspended) return;
         float dt = (float)delta;
-        if (_popups.Count > 0)
+        if (_popups.Count > 0 && !IsBlocking)
         {
             for (int i = _popups.Count - 1; i >= 0; --i)
             {

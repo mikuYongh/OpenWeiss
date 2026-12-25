@@ -94,7 +94,7 @@ public partial class CardDetails : Node2D
         _fontUi = OfficialFont.GetGothic(_languageCode);
         _logChrTex = BattleText.LoadPng(PresDir + "log_chr_8888.png");
         _fightBaseTex = BattleText.LoadPng(PresDir + "fight_base_8888.png");
-        Visible = false;
+        Close();
     }
 
     public bool IsOpen() => !string.IsNullOrEmpty(Mode);

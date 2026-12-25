@@ -221,9 +221,11 @@ public partial class Hud : Node2D
     private int _dragCandidateUid;
     private Vector2 _dragStartPos;
     private bool _isDragging;
+    private GDictionary _pendingSingleHandAction;
     private bool _wasOpeningBlocking;
 
     public bool IsDraggingHandCard => _isDragging && _dragCandidateUid > 0;
+    public bool HasPendingHandPress => _dragCandidateUid > 0 || _pendingSingleHandAction != null;
 
     private readonly List<(Rect2 rect, int uid)> _handHits = new();
     private readonly List<(Rect2 rect, int side, string zone, int slot)> _pileHits = new();
@@ -273,6 +275,7 @@ public partial class Hud : Node2D
         _ripples.Clear();
         _dragCandidateUid = 0;
         _isDragging = false;
+        _pendingSingleHandAction = null;
         _wasOpeningBlocking = false;
     }
 
@@ -286,19 +289,42 @@ public partial class Hud : Node2D
     {
         int uid = _dragCandidateUid;
         bool wasDragging = _isDragging;
+        var singleAction = _pendingSingleHandAction;
         _dragCandidateUid = 0;
         _isDragging = false;
-        if (!wasDragging || uid <= 0) return false;
-        PendingSlotPlayUid = 0;
-        QueueRedraw();
-        return TryDropHandCard(uid, at);
+        _pendingSingleHandAction = null;
+        if (uid <= 0) return false;
+        if (wasDragging)
+        {
+            PendingSlotPlayUid = 0;
+            QueueRedraw();
+            return TryDropHandCard(uid, at);
+        }
+        if (singleAction != null)
+        {
+            if (_table == null || _table.Effects.IsBlocking || _table.DetailsOverlay?.IsOpen() == true ||
+                PendingChoices.Count > 0 || _table.PendingConfirmation.Count > 0 || ShouldShowStructuredChoiceModal() || IsOpeningPrompt)
+                return false;
+            // Execute single-action hand card on release only if pointer stayed on the pressed card.
+            for (int i = _handHits.Count - 1; i >= 0; i--)
+            {
+                if (_handHits[i].uid == uid && _handHits[i].rect.HasPoint(at))
+                {
+                    _table.ChooseAction(singleAction);
+                    return true;
+                }
+            }
+            QueueRedraw();
+        }
+        return false;
     }
 
     public void CancelHandDrag()
     {
-        if (_dragCandidateUid == 0 && PendingSlotPlayUid == 0) return;
+        if (_dragCandidateUid == 0 && PendingSlotPlayUid == 0 && _pendingSingleHandAction == null) return;
         _dragCandidateUid = 0;
         _isDragging = false;
+        _pendingSingleHandAction = null;
         PendingSlotPlayUid = 0;
         QueueRedraw();
     }
@@ -1761,7 +1787,7 @@ public partial class Hud : Node2D
     public void ToggleHand()
     {
         HandOpen = !HandOpen;
-        PendingSlotPlayUid = 0;
+        CancelHandDrag();
         _table.EmitBattleCue(HandOpen ? "hand_in" : "hand_out");
         QueueRedraw();
     }
@@ -1865,11 +1891,19 @@ public partial class Hud : Node2D
                 matches.Add(opt);
                 if (opt.GetValueOrDefault("kind", "").AsString() != "play") allPlaySlots = false;
             }
-            if (matches.Count == 0) { _dragCandidateUid = 0; _table.PlayUiCue("ui_error"); return; }
+            if (matches.Count == 0) { _dragCandidateUid = 0; _pendingSingleHandAction = null; _table.PlayUiCue("ui_error"); return; }
             if (matches.Count == 1)
             {
-                _dragCandidateUid = 0;
-                _table.ChooseAction(matches[0]);
+                _pendingSingleHandAction = matches[0];
+                for (int index = 0; index < _table.Options.Count; index++)
+                {
+                    if (SelectedCard(_table.Options[index].AsGodotDictionary()) == uid)
+                    {
+                        _table.Choice = index;
+                        break;
+                    }
+                }
+                QueueRedraw();
                 return;
             }
             if (allPlaySlots)

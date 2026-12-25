@@ -48,6 +48,7 @@ public partial class LessonScreen : ArtNode
     {
         ReadLines();
         Table.ChangeLanguage(code);
+        UseLanguage(code);
         // Redraw the active prompt without reapplying draws, damage or any other command.
         int selected = _cursor;
         RenderStep(false);

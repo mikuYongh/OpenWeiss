@@ -882,8 +882,8 @@ public partial class FightScreen : Node3D
         if (Hud == null || !IsVisibleInTree() ||
             @event is not InputEventMouseButton { Pressed: false, ButtonIndex: MouseButton.Left } release) return;
         bool wasDrag = Hud.IsDraggingHandCard;
-        Hud.FinishHandDrag(Hud.GetGlobalTransformWithCanvas().AffineInverse() * release.Position);
-        if (wasDrag) GetViewport().SetInputAsHandled();
+        bool acted = Hud.FinishHandDrag(Hud.GetGlobalTransformWithCanvas().AffineInverse() * release.Position);
+        if (wasDrag || acted) GetViewport().SetInputAsHandled();
     }
 
     public override void _Notification(int what)
@@ -1028,7 +1028,7 @@ public partial class FightScreen : Node3D
             GetViewport().SetInputAsHandled();
             return;
         }
-        if (@event.IsActionPressed("ui_cancel") && Hud.PendingSlotPlayUid > 0)
+        if (@event.IsActionPressed("ui_cancel") && (Hud.PendingSlotPlayUid > 0 || Hud.IsDraggingHandCard || Hud.HasPendingHandPress))
         {
             Hud.CancelHandDrag();
             PlayUiCue("ui_cancel");
